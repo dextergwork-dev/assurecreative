@@ -1,13 +1,13 @@
 ---
 name: jones
-description: "Generate full Jones Contracting ad packages: concept fields, timing table with visual directions, style rules, and AI prompts. Use when rewriting or building 45-second ad scripts for Jones. Always ask for supporting clips first if not provided. Incorporates brand research outputs."
+description: "Generate full Jones Contracting ad packages: concept fields, timing table with visual directions, style rules, and AI prompts. Use when rewriting or building 45-second ad scripts for Jones. Always ask for supporting clips first if not provided. Can transcribe the talking-head video to extract spoken lines. Incorporates brand research outputs."
 type: workflow
 lifecycle: active
 ---
 
 # Jones Ad Package — Full Script + Editor Guideline
 
-When the user asks to rewrite a script or build an ad for Jones Contracting, deliver the full package below. Before generating, ask where the supporting clips or stills are if the user has not already linked them.
+When the user asks to rewrite a script or build an ad for Jones Contracting, deliver the full package below. Before generating, ask where the supporting clips or stills are if the user has not already linked them. If a talking-head video link is provided, transcribe it first and use the successful takes as the source for the script lines.
 
 ## Output Format
 
@@ -48,12 +48,20 @@ Only for sections where real footage may not clearly show the idea. Photoreal, N
 - Hook-first. Two hooks + same body when requested.
 - Before writing claims, flag Meta Housing special ad category uncertainty if relevant. Not legal advice.
 
+## Transcription Step
+If the user provides a talking-head video link (Google Drive or similar):
+1. Open the link and attempt to access the video.
+2. Transcribe the spoken lines, focusing on the clean takes (ignore direction, restarts, and off-camera talk).
+3. Extract the usable hook and body lines from the successful takes.
+4. Use those transcribed lines as the base for the script in the package. Do not invent new wording unless the user asks to refine.
+
 ## Research Integration
 If research is needed first, run the brand research skills in /workspace/artifacts/skills/ (usp, brand-research, evolve-research, market-sophistication, differentiator, objections, ad-roadmap). Use the outputs to fill Desire, Avatar, Angle, and Mechanism.
 
 ## Workflow
 1. Confirm supporting clips or stills location. Ask if missing.
-2. Pull or confirm research angles if needed.
-3. Write two hooks (or the requested number) that splice cleanly into one body.
-4. Build the timing table with visual directions and preferred assets.
-5. Output the full package in the format above.
+2. If a talking-head video is linked, transcribe it and extract the clean spoken lines.
+3. Pull or confirm research angles if needed.
+4. Write two hooks (or the requested number) that splice cleanly into one body, using transcribed lines when available.
+5. Build the timing table with visual directions and preferred assets.
+6. Output the full package in the format above.
