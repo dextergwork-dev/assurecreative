@@ -1,0 +1,20 @@
+{
+  "skill": "jones-ad-package",
+  "test_cases": [
+    {
+      "name": "rewrite_with_clips",
+      "input": "Rewrite this script for Jones and make the full package. Clips are in the Drive folder I linked.",
+      "assertions": ["Asks nothing about clips if already linked", "Outputs concept fields", "Outputs timing table with Time / Script Line / What You Should See On Screen / Preferred Assets / Notes", "Includes style rules and AI prompts"]
+    },
+    {
+      "name": "rewrite_no_clips",
+      "input": "Rewrite this script for the Comer remodel ad.",
+      "assertions": ["Asks where the supporting clips or stills are before generating", "Does not generate the full package until clips are provided or confirmed"]
+    },
+    {
+      "name": "two_hooks_same_body",
+      "input": "Make two hooks with the same body in the package format.",
+      "assertions": ["Produces two hook rows in the timing table", "Body lines are identical under both", "Follows spoken-words-only and 45-second rules"]
+    }
+  ]
+}
