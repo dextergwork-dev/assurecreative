@@ -46,6 +46,7 @@ Only for sections where real footage may not clearly show the idea. Photoreal, N
 - Only claims the client can stand behind. Free quote CTA.
 - Local signals (Comer, Northeast Georgia).
 - Hook-first. Two hooks + same body when requested.
+- No new hooks. Hooks are already filmed on the talking-head video. Never write fresh hook wording. To rework a hook, only trim, shorten or reorder words actually spoken in the video transcript, so the editor can cut it from real takes. Fix flow problems (like a hook repeating the body opener) in the edit.
 - Before writing claims, flag Meta Housing special ad category uncertainty if relevant. Not legal advice.
 
 ## Transcription Step
@@ -62,6 +63,6 @@ If research is needed first, run the brand research skills in /workspace/artifac
 1. Confirm supporting clips or stills location. Ask if missing.
 2. If a talking-head video is linked, transcribe it and extract the clean spoken lines.
 3. Pull or confirm research angles if needed.
-4. Write two hooks (or the requested number) that splice cleanly into one body, using transcribed lines when available.
+4. Pull the hooks from the transcript (or as given). Any hook variations must be trims or reorders of spoken words only, and must splice cleanly into one body.
 5. Build the timing table with visual directions and preferred assets.
 6. Output the full package in the format above.
