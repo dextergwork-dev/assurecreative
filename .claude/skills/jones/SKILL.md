@@ -55,6 +55,12 @@ If the user provides a talking-head video link (Google Drive or similar):
 2. Transcribe the spoken lines, focusing on the clean takes (ignore direction, restarts, and off-camera talk).
 3. Extract the usable hook and body lines from the successful takes.
 4. Use those transcribed lines as the base for the script in the package. Do not invent new wording unless the user asks to refine.
+5. Give the editor the source timestamp of the best take for each line.
+
+How to get the audio from a large Drive video (works on multi-GB files shared "anyone with the link"):
+- Stream the audio only, no full download: `ffmpeg -nostdin -y -i "https://drive.usercontent.google.com/download?id=<FILE_ID>&export=download&confirm=t" -vn -ac 1 -ar 16000 audio.wav`
+- Transcribe with faster-whisper (`pip install faster-whisper`, model `small.en`, timestamps on). Load the wav with Python's wave module and pass the samples as a numpy array.
+- Off-camera director lines and "the line will be" read-outs are not takes. Use the talent's clean reads.
 
 ## Research Integration
 If research is needed first, run the brand research skills in /workspace/artifacts/skills/ (usp, brand-research, evolve-research, market-sophistication, differentiator, objections, ad-roadmap). Use the outputs to fill Desire, Avatar, Angle, and Mechanism.
