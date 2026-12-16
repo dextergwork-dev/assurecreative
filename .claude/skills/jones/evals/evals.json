@@ -1,5 +1,5 @@
 {
-  "skill": "jones-ad-package",
+  "skill": "jones",
   "test_cases": [
     {
       "name": "rewrite_with_clips",

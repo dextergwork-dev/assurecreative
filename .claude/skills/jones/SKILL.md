@@ -1,5 +1,5 @@
 ---
-name: jones-ad-package
+name: jones
 description: "Generate full Jones Contracting ad packages: concept fields, timing table with visual directions, style rules, and AI prompts. Use when rewriting or building 45-second ad scripts for Jones. Always ask for supporting clips first if not provided. Incorporates brand research outputs."
 type: workflow
 lifecycle: active

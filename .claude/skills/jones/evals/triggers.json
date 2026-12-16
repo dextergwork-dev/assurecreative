@@ -1,5 +1,5 @@
 {
-  "skill": "jones-ad-package",
+  "skill": "jones",
   "test_cases": [
     {"input": "Rewrite this script in the full package format", "should_trigger": true},
     {"input": "Make the editor guideline with the timing table for this ad", "should_trigger": true},
