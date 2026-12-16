@@ -1,6 +1,6 @@
 # Jones Contracting | 12.08.26 Full House Remodel | Ad 2 Static Collages (4:5)
 
-Mockups: `ad2-collage-A.jpg`, `ad2-collage-B.jpg`, `ad2-collage-C.jpg` (1080 x 1350). Layout and photo picks are final; swap in the real JC logo tile and brand font.
+Mockups: `ad2-collage-A.jpg`, `ad2-collage-B.jpg`, `ad2-collage-C.jpg` (1080 x 1350). JC mark is the real logo on the sage tile (`jc-mark-sage.png`). Swap in the brand font if different.
 
 Photos & footage: https://drive.google.com/drive/folders/1Tp_Y97nzXKxx2O-xpFOyTBQ8hZpzeVaN?usp=sharing
 Stills: https://drive.google.com/drive/folders/1lJEyQ3yEgHQoYiEKsRoRl7Q9l6a9lnZp?usp=drive_link
