@@ -3,6 +3,12 @@
 Main video: Ad 2.MP4 · B-roll: a7v-0205 to a7v-0216 · Stills: DSC07266 to DSC07273 (.ARW)
 All timestamps are source timecode in Ad 2.MP4. Transcript: `ad2-transcript.txt`.
 
+## Drive Links
+- Main talking head (Ad 2.MP4): https://drive.google.com/file/d/1uFQv21v8SbMPNZistuEupt-Exohx0X2U/view?usp=drive_link
+- Main footage folder: https://drive.google.com/drive/folders/1Tp_Y97nzXKxx2O-xpFOyTBQ8hZpzeVaN
+- B-roll (a7v-0205 to a7v-0216): https://drive.google.com/drive/folders/1ItTWT_WIQfHL1rfXEOyppbxQQLHwciAo?usp=drive_link
+- Stills (DSC .ARW): https://drive.google.com/drive/folders/1lJEyQ3yEgHQoYiEKsRoRl7Q9l6a9lnZp?usp=drive_link
+
 ## Concept Fields
 **Ad Concept (Test Type):** Hook test. Five hook cuts on one body.
 **Desire (LF8):** Comfort and better living conditions; care and protection of loved ones.
