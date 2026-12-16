@@ -62,6 +62,12 @@ How to get the audio from a large Drive video (works on multi-GB files shared "a
 - Transcribe with faster-whisper (`pip install faster-whisper`, model `small.en`, timestamps on). Load the wav with Python's wave module and pass the samples as a numpy array.
 - Off-camera director lines and "the line will be" read-outs are not takes. Use the talent's clean reads.
 
+## Static / Collage Requests
+When the deliverable is a static or collage, write the editor brief only. Do not design or render the collage.
+Brief contents: Links, Concept Fields, Specs (size, export, file names), Layout System (logo tile, headline, subline, grid, CTA, safe area), Iterations table (Version | Headline | Grid | Photos in order | Notes), Photo Prep, Style Rules, Flags.
+Open the stills to pick photos by what they actually show, and name each by file name with a short description.
+Headlines reuse the video script wording so the static and video say the same thing.
+
 ## Research Integration
 If research is needed first, run the brand research skills in /workspace/artifacts/skills/ (usp, brand-research, evolve-research, market-sophistication, differentiator, objections, ad-roadmap). Use the outputs to fill Desire, Avatar, Angle, and Mechanism.
 
