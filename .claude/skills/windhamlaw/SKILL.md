@@ -1,9 +1,9 @@
 ---
-name: clip-to-script
-description: "Build ad scripts from video or audio a client sent us. Transcribes each clip, treats each clip (or each Hold) as one video idea, and writes the script from the words actually spoken, with best-take timestamps for the editor. Uses the client's research pack (clients/<client>.md) to fill the concept fields. Use when the user sends client footage or audio and wants scripts, e.g. 'build scripts from Ben's clips', 'what did he film', 'script these holds'. For Jones Contracting full packages, use /jones."
+name: windhamlaw
+description: "Build Windham Law (Ben F. Windham, P.C.) ad scripts from video or audio the client sent us. Transcribes each clip, treats each clip (or each Hold) as one video idea, and writes the script from the words actually spoken, with best-take timestamps for the editor. Uses the client's research pack (clients/<client>.md) to fill the concept fields. Use when the user sends client footage or audio and wants scripts, e.g. 'build scripts from Ben's clips', 'what did he film', 'script these holds'. For Jones Contracting full packages, use /jones."
 ---
 
-# Clip to Script
+# Windham Law: Clip to Script
 
 Client footage in, one script per clip out. The script is what the person actually said on camera. We never write lines that weren't filmed unless the user asks.
 
@@ -22,7 +22,7 @@ Run the bundled helper per clip (files must be shared "anyone with the link"; it
 
 ```
 pip install -q faster-whisper   # once per session
-python3 -I .claude/skills/clip-to-script/scripts/transcribe.py "<drive link or file id or local path>" <out.txt>
+python3 -I .claude/skills/windhamlaw/scripts/transcribe.py "<drive link or file id or local path>" <out.txt>
 ```
 
 Save each transcript next to the package as `<client>/<clip-name>-transcript.txt`.
