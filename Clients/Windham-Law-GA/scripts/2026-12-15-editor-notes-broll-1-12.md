@@ -13,6 +13,15 @@ Goes with the rewritten scripts in `2026-12-15-scripts-rewrite.md`. #13 has its 
 - AI B-roll is for text-to-video tools (Veo, Kling, Runway, Sora), 9:16, 4 to 5 s, no audio. Generate 2 to 3 takes per prompt and keep the cleanest.
 - Negative prompt for every shot: "no faces in focus, no logos, no readable text, no license plates, no blood, no injured people."
 
+**Color grading (from the client: a conversion LUT alone won't be enough)**
+- The RFM clips are Sony XAVC. Check the XML sidecars (CaptureGammaEquation) to confirm the log profile, most likely S-Log3 / S-Gamut3.Cine.
+- Use the LUT or a Color Space Transform (Sony log to Rec.709) as the starting point only, then grade each clip by hand.
+- Per clip: set exposure and contrast first, then white balance, then skin tones (Ben's face sits on the vectorscope skin line, no orange or magenta cast).
+- Match every clip to one hero shot of Ben, so RFM3901 to RFM3908 look like the same day and the same room.
+- Watch for lifted, milky blacks and clipped window highlights. Fix with curves, not by pushing the LUT harder.
+- Add the creative look last, kept light. Grade the AI B-roll to match Ben's footage, not the other way around.
+- Do one test export to phone before the full batch. Most viewers watch on a phone at full brightness.
+
 ---
 
 ## Reactions (#1 to #6)

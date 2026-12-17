@@ -54,6 +54,7 @@ Short cut (about 50 s): hook, black box, hiring, "doesn't stop at the driver", i
 - Hard rule for AI B-roll: nothing that looks like the real crash, the real victims, the real company, or Georgia Southern. No people's faces, no wreckage, no bodies, no logos, no readable plates. Symbolic only.
 - Add a small "Dramatization" tag (bottom corner) on any AI shot of a truck or road.
 - Close on Ben with a 1 s hold before the CTA lower third.
+- Color: the conversion LUT is only a starting point. Grade RFM3905 by hand and match it to the other clips (see the color grading notes in the all-13 doc).
 
 ## AI B-roll prompts
 Made for text-to-video tools (Veo, Kling, Runway, Sora). Generate in 9:16, 4 to 5 s, no audio. Add to every prompt as a negative: "no people's faces, no crash, no wreckage, no logos, no text, no license plates, no blood."
