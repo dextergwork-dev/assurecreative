@@ -45,6 +45,37 @@ Short cut (about 50 s): hook, black box, hiring, "doesn't stop at the driver", i
 | 1:07 | If a truck hit you or someone you love, the company has to answer too. | Not filmed | Text on screen over Ben | Pickup or text only |
 | 1:12 | My name is Ben F. Windham... Give me a call. | RFM3901 clip ~9:10 / audio 0:21:24 | Name lower third, phone number, "Free consultation" | May sit past clip end. Needs Patrick and Ben's OK |
 
+## Editor notes
+- Ben on camera about 60% of the time. B-roll only under lines 2, 3, 4, 6, 7, and as 1 to 2 s cutaways, never longer than 3 s.
+- Tone is somber and factual. No music stings, no whooshes, no zoom punches. Low, slow piano or ambient bed at about -24 dB, out under the close.
+- Captions: white, bold, centered lower third, 2 to 4 words per card, matching Ben's audio exactly.
+- Key numbers ("Zero braking", "$750,000 vs $25,000") get a full-screen text card, 1.5 s each.
+- Color: cool, slightly desaturated grade on all AI B-roll so it reads as one look and doesn't feel like news footage.
+- Hard rule for AI B-roll: nothing that looks like the real crash, the real victims, the real company, or Georgia Southern. No people's faces, no wreckage, no bodies, no logos, no readable plates. Symbolic only.
+- Add a small "Dramatization" tag (bottom corner) on any AI shot of a truck or road.
+- Close on Ben with a 1 s hold before the CTA lower third.
+
+## AI B-roll prompts
+Made for text-to-video tools (Veo, Kling, Runway, Sora). Generate in 9:16, 4 to 5 s, no audio. Add to every prompt as a negative: "no people's faces, no crash, no wreckage, no logos, no text, no license plates, no blood."
+
+| # | Under line | Shot | Prompt |
+|---|-----------|------|--------|
+| B1 | 0:00 Hook | Empty interstate at dawn | Vertical 9:16 cinematic shot of an empty four-lane interstate highway through flat Georgia pine forest at dawn, low fog over the road, soft blue and pale gold light, slow forward dolly at road level, quiet and somber mood, shallow depth of field, film grain, cool desaturated grade |
+| B2 | 0:08 Clinical training | Nursing gear, no people | Vertical 9:16 close-up of a navy nursing scrub top folded on a car passenger seat next to a stethoscope and a coffee cup, early morning light through the windshield, slow push in, soft focus background of a highway, calm and quiet, cool desaturated grade |
+| B3 | 0:12 Stopped in traffic | Brake lights | Vertical 9:16 shot from behind a line of stopped cars on a highway at early morning, red brake lights glowing in light fog, camera static at bumper height, long lens compression, no visible plates, somber tone, cool desaturated grade |
+| B4 | 0:20 Black box | Data readout | Vertical 9:16 macro shot of a dark electronic data recorder screen showing a speed graph that stays flat and never drops, a single line labeled with no text, green glow on black, slow rack focus, clinical and cold mood |
+| B5 | 0:20 Black box (alt) | Brake pedal untouched | Vertical 9:16 close-up of a large truck's brake pedal in a dim cab, the pedal stays still, dust in a thin beam of light, slow push in, tense and quiet, cool desaturated grade |
+| B6 | 0:24 Hiring standards | Hiring file | Vertical 9:16 overhead shot of a manila personnel file on a dark wood desk, pages slowly fan open by themselves revealing blank forms with checkbox rows, one red stamp mark with no readable text, warm desk lamp light, slow top-down push in |
+| B7 | 0:24 Under oath (alt) | Empty courtroom | Vertical 9:16 slow dolly through an empty wood-paneled courtroom toward the witness stand, soft window light, dust in the air, no people, quiet and serious mood, cool desaturated grade |
+| B8 | 0:35 Doesn't stop at the driver | Truck to company | Vertical 9:16 shot that starts on an unbranded white semi truck parked in an empty depot lot at dusk and slowly cranes up to reveal a plain unmarked corporate office building behind it with lit windows, no logos, no text, calm and ominous |
+| B9 | 0:45 Federal rules | Logbook and checklist | Vertical 9:16 close-up of a paper driver logbook and an inspection checklist clipboard on a truck dashboard, columns of blank grid lines, a pen resting on top, slow slide left, morning light, no readable text |
+| B10 | 0:45 Drug tests (alt) | Lab vials | Vertical 9:16 macro shot of sealed lab sample vials in a rack under cool clinical light, slow rack focus across the vials, no labels, sterile mood |
+| B11 | 0:53 $750,000 vs $25,000 | Scale | Vertical 9:16 minimal studio shot of a brass balance scale on a dark background, one side heavy and low with a large stack of plain gold coins, the other side high with a few coins, slow orbit, dramatic rim light, no text |
+| B12 | 1:00 Rules followed | Empty highway, day | Vertical 9:16 aerial shot slowly rising over a Georgia interstate in clear daylight with light, moving traffic far below, unbranded trucks keeping safe distance, calm and hopeful tone, slightly warmer grade |
+| B13 | 1:07 "If a truck hit you" | Family at home | Vertical 9:16 shot of two coffee mugs on a kitchen table by a window, morning light, one chair empty, slow push in, quiet and tender mood, no people, soft warm grade |
+
+Use B1 to B4, B6, B8 and B11 for the short cut. Generate 2 to 3 takes per prompt and keep the calmest one.
+
 ## Alternate hooks
 - "A trucking case doesn't stop at the driver." RFM3905 clip ~2:48. Cold open, then cut to the 2015 line.
 - "$750,000 vs $25,000." RFM3907 clip ~2:19. For the short paid cut.
