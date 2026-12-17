@@ -41,3 +41,44 @@ About 105 words, about 42 s.
 | Clip | Idea | Avatar | Runtime | Ready or Needs pickup |
 |------|------|--------|---------|-----------------------|
 | RFM3905 | #13 Georgia Southern | C, truck crash victims and families | ~42 s | Ready for cut; Ben's approval to publish |
+
+---
+
+## Rewrite: planned script + brand research
+
+**Avatar:** People hit by a truck, and their families (C)
+**Angle:** You'll go after the company, not just the driver (Roadmap #4) + you'll hold the trucking company responsible (Roadmap #9)
+**Mechanism:** M3 Company Behind the Driver + M5 Federal Rule Check, with the M1 insurance gap as the payoff
+
+**Script** (planned wording kept; [NEW] = added from research, needs VO or pickup)
+In 2015, five Georgia Southern nursing students were killed on I-16. What the investigation found still matters on Georgia roads today.
+They were headed to clinical training at a Savannah hospital early that morning, stopped in traffic from an earlier crash. A tractor-trailer hit their cars from behind.
+The truck's black box showed no braking before impact.
+Then, during the lawsuits, company leaders admitted under oath that the driver didn't meet the company's own hiring standards, because of an earlier rollover.
+That's why, in Georgia, a trucking case doesn't stop at the driver. Who hired him, what they knew, and what their own rules said can all matter.
+[NEW] Trucking companies answer to federal rules on hiring, driving hours, drug tests and inspections. When they skip one, it's in their records.
+[NEW] And interstate trucking companies generally carry at least $750,000 in insurance. Most Georgia drivers carry $25,000.
+The families' cases settled. Those rules exist for a reason, and they only protect anyone when they're followed.
+[NEW] If a truck hit you or someone you love, the company has to answer too.
+My name is Ben F. Windham. I'm a trial lawyer in the state of Georgia for over 25 years. Give me a call.
+
+About 165 words, about 65 s. 45 s cut: drop the federal-rules line and the clinical-training detail.
+
+**Caption:** Trucking companies set their own rules for who gets behind the wheel. When they ignore them, the case doesn't stop at the driver. #truckingsafety #georgia
+**YouTube title:** The Georgia Southern I-16 Crash: Why the Trucking Company Had to Answer
+
+**Where each line comes from**
+| Line | Source | Best Take |
+|------|--------|-----------|
+| Hook, clinical training, black box, "doesn't stop at the driver", close | Planned script, filmed in Ben's words | Clip ~0:11, ~0:36, ~2:48, ~3:38 |
+| Rollover / hiring standards | Planned script. Ben filmed a different version (no rollover) | Clip ~2:22. Use Ben's take or pick up |
+| Federal rules line | New, from #9 trucking myths | Clip RFM3907 takes can cover it as a cutaway |
+| $750,000 vs $25,000 | New, Ben filmed it in #9 | RFM3907 clip ~2:19 / audio 0:57:04 |
+| "If a truck hit you..." | New | Pickup or text on screen |
+| CTA | Filmed in #7 | RFM3901 clip ~9:10 / audio 0:21:24 |
+
+**Flags**
+- Still Ben's call to publish.
+- Captions must match the audio. Where Ben's take differs from the planned line ("Highway 16", no rollover), either caption his words or film the planned line.
+- Confirm the rollover detail is accurate before anyone films it.
+- No victim names, photos or crash footage. Not a Windham result.
