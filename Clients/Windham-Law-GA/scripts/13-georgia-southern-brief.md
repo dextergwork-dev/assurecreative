@@ -19,8 +19,8 @@ Why we testing it? It's real Georgia proof that a trucking case reaches the comp
 ## Script
 In 2015, five Georgia Southern nursing students were killed on I-16. What the investigation found still matters on Georgia roads today.
 They were headed to clinical training at a Savannah hospital early that morning, stopped in traffic from an earlier crash. A tractor-trailer hit their cars from behind.
-The truck's black box showed no braking before impact.
-Then, during the lawsuits, company leaders admitted under oath that the driver didn't meet the company's own hiring standards, because of an earlier rollover.
+The lawsuits say the driver never hit the brakes.
+A previous employer had fired him for falling asleep and rolling a truck. The company hired him anyway.
 That's why, in Georgia, a trucking case doesn't stop at the driver. Who hired him, what they knew, and what their own rules said can all matter.
 Trucking companies answer to federal rules on hiring, driving hours, drug tests and inspections. When they skip one, it's in their records.
 And interstate trucking companies generally carry at least $750,000 in insurance. Most Georgia drivers carry $25,000.
@@ -29,7 +29,7 @@ If a truck hit you or someone you love, the company has to answer too.
 My name is Ben F. Windham. I'm a trial lawyer in the state of Georgia for over 25 years. Give me a call.
 
 Full cut: about 205 words, about 80 s.
-Short cut (about 50 s): hook, black box, hiring, "doesn't stop at the driver", insurance, "If a truck hit you", CTA.
+Short cut (about 50 s): hook, never braked, hiring, "doesn't stop at the driver", insurance, "If a truck hit you", CTA.
 
 ## Editor Table
 | Time | Script Line | Best Take (source timecode) | What You Should See On Screen | Notes |
@@ -49,7 +49,7 @@ Short cut (about 50 s): hook, black box, hiring, "doesn't stop at the driver", i
 - Ben on camera about 60% of the time. B-roll only under lines 2, 3, 4, 6, 7, and as 1 to 2 s cutaways, never longer than 3 s.
 - Tone is somber and factual. No music stings, no whooshes, no zoom punches. Low, slow piano or ambient bed at about -24 dB, out under the close.
 - Captions: white, bold, centered lower third, 2 to 4 words per card, matching Ben's audio exactly.
-- Key numbers ("Zero braking", "$750,000 vs $25,000") get a full-screen text card, 1.5 s each.
+- Key cards ("Never braked (per the lawsuits)", "$750,000 vs $25,000") get a full-screen text card, 1.5 s each.
 - Color: cool, slightly desaturated grade on all AI B-roll so it reads as one look and doesn't feel like news footage.
 - Hard rule for AI B-roll: nothing that looks like the real crash, the real victims, the real company, or Georgia Southern. No people's faces, no wreckage, no bodies, no logos, no readable plates. Symbolic only.
 - Add a small "Dramatization" tag (bottom corner) on any AI shot of a truck or road.
@@ -64,8 +64,8 @@ Made for text-to-video tools (Veo, Kling, Runway, Sora). Generate in 9:16, 4 to 
 | B1 | 0:00 Hook | Empty interstate at dawn | Vertical 9:16 cinematic shot of an empty four-lane interstate highway through flat Georgia pine forest at dawn, low fog over the road, soft blue and pale gold light, slow forward dolly at road level, quiet and somber mood, shallow depth of field, film grain, cool desaturated grade |
 | B2 | 0:08 Clinical training | Nursing gear, no people | Vertical 9:16 close-up of a navy nursing scrub top folded on a car passenger seat next to a stethoscope and a coffee cup, early morning light through the windshield, slow push in, soft focus background of a highway, calm and quiet, cool desaturated grade |
 | B3 | 0:12 Stopped in traffic | Brake lights | Vertical 9:16 shot from behind a line of stopped cars on a highway at early morning, red brake lights glowing in light fog, camera static at bumper height, long lens compression, no visible plates, somber tone, cool desaturated grade |
-| B4 | 0:20 Black box | Data readout | Vertical 9:16 macro shot of a dark electronic data recorder screen showing a speed graph that stays flat and never drops, a single line labeled with no text, green glow on black, slow rack focus, clinical and cold mood |
-| B5 | 0:20 Black box (alt) | Brake pedal untouched | Vertical 9:16 close-up of a large truck's brake pedal in a dim cab, the pedal stays still, dust in a thin beam of light, slow push in, tense and quiet, cool desaturated grade |
+| B4 | 0:20 Never braked (alt) | Data readout | Vertical 9:16 macro shot of a dark electronic data recorder screen showing a speed graph that stays flat and never drops, a single line labeled with no text, green glow on black, slow rack focus, clinical and cold mood |
+| B5 | 0:20 Never braked | Brake pedal untouched | Vertical 9:16 close-up of a large truck's brake pedal in a dim cab, the pedal stays still, dust in a thin beam of light, slow push in, tense and quiet, cool desaturated grade |
 | B6 | 0:24 Hiring standards | Hiring file | Vertical 9:16 overhead shot of a manila personnel file on a dark wood desk, pages slowly fan open by themselves revealing blank forms with checkbox rows, one red stamp mark with no readable text, warm desk lamp light, slow top-down push in |
 | B7 | 0:24 Under oath (alt) | Empty courtroom | Vertical 9:16 slow dolly through an empty wood-paneled courtroom toward the witness stand, soft window light, dust in the air, no people, quiet and serious mood, cool desaturated grade |
 | B8 | 0:35 Doesn't stop at the driver | Truck to company | Vertical 9:16 shot that starts on an unbranded white semi truck parked in an empty depot lot at dusk and slowly cranes up to reveal a plain unmarked corporate office building behind it with lit windows, no logos, no text, calm and ominous |
@@ -87,8 +87,11 @@ YouTube title: The Georgia Southern I-16 Crash: Why the Trucking Company Had to 
 
 ## Flags
 - Ben decides whether it runs after seeing the cut. He knows the lawyers involved.
-- Captions must match the audio. Where Ben's take differs from the script (Highway 16, barreled, zero braking, no rollover), caption his words or film the script line.
-- Confirm the rollover detail is accurate before anyone films it.
+- Captions must match the audio. Where Ben's take differs from the script (Highway 16, barreled), caption his words or film the script line.
+- Fact check: cut Ben's "black box showed zero braking". No source has black box data; the lawsuits and police say he never braked.
+- Fact check: the rollover line is sourced (fired for falling asleep and rolling a truck about 16 months earlier, then hired). Cut "ignoring prior infractions" from Ben's take.
+- If the company is ever named, it's Total Transportation of Mississippi, a U.S. Xpress company. Not Covenant.
+- Settlements totaled about $78M by July 2016. Don't add the figure without the firm's OK.
 - Two lines are not filmed (federal rules, "If a truck hit you"). Use VO, on-screen text, or pick up.
 - No victim names, victim photos or crash footage.
 - Not a Windham result. Don't imply Ben worked the case.

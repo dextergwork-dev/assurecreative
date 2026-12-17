@@ -145,7 +145,7 @@ Close: Not sure where you stand? Give me a call, and I'll point you to the right
 Hook: A Tesla on Autopilot crashes. Who's at fault, the driver or Tesla?
 In 2019 in Key Largo, the driver dropped his phone, looked for it, and drove through an intersection into an SUV. One person died.
 So the driver gets all the blame, right? Not quite. The jury put 67% on the driver and 33% on Tesla, about $243 million, mostly punitive. Tesla is appealing.
-Georgia works the same way. A jury splits fault between everyone who caused the crash.
+In Georgia, a jury can also split fault between everyone who caused the crash.
 So if the insurance company says it's all on you, that's not the final word.
 Close: Driver assist isn't a free pass. But blame isn't all-or-nothing either. Give me a call.
 
@@ -158,9 +158,9 @@ Close: Driver assist isn't a free pass. But blame isn't all-or-nothing either. G
 
 Hook: Hit by a ball at a Braves game. Everyone says that's on you. A Georgia court said not so fast.
 A fan at the 2021 World Series says a player threw a ball her way between innings and hit her in the eye. A Cobb County judge threw her case out before trial.
-The Court of Appeals revived it. Georgia has no special baseball rule. The team has to prove she knew about this exact danger and accepted it.
+The Court of Appeals revived it. The Braves can't use Georgia's baseball rule to get the case thrown out. The team has to prove she knew about this exact danger and accepted it.
 A foul ball during play is one thing. A hard throw between innings is another.
-The case is back in Cobb County. But the lesson holds anywhere. Buying a ticket, or walking into a store, doesn't mean you accepted every risk.
+The case is back in Cobb County, and it's not decided. But the lesson holds anywhere. Buying a ticket, or walking into a store, doesn't mean you accepted every risk.
 Close: Hurt somewhere they told you it was your own fault? Give me a call.
 
 ---
@@ -171,8 +171,8 @@ Close: Hurt somewhere they told you it was your own fault? Give me a call.
 **Mechanism:** M3 Company Behind the Driver + M5 Federal Rule Check
 
 Hook: In 2015, five Georgia Southern nursing students were killed on I-16. What the investigation found still matters on Georgia roads.
-They were stopped in traffic on the way to clinical training. A tractor-trailer barreled into them. The black box showed zero braking.
-Under oath, the company admitted it ignored its own hiring rules and the driver's past record.
+They were stopped in traffic on the way to clinical training. A tractor-trailer barreled into them. The lawsuits say the driver never hit the brakes.
+A previous employer had fired him for falling asleep and rolling a truck. The company hired him anyway.
 That's why a trucking case doesn't stop at the driver. Who hired him, what they knew, and what their own rules said all matter.
 Those cases settled. The rules exist for a reason, but they only protect anyone when they're followed.
 Close: If a truck hit you or someone you love, the company has to answer too. Give me a call.

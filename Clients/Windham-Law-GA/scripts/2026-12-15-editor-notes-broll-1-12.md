@@ -162,7 +162,7 @@ Goes with the rewritten scripts in `2026-12-15-scripts-rewrite.md`. #13 has its 
 **Editor notes**
 - News-style hook. Text "Driver or Tesla?" from frame 1. Don't show Tesla logos or the real crash; use generic EV shots.
 - 67 / 33 gets an animated split bar (67% driver, 33% car maker).
-- "$243 million" full-screen card. Note on screen: "Verdict under appeal."
+- "$243 million" full-screen card. Note on screen: "Verdict under appeal." Recheck the appeal status the day before posting.
 - Don't imply Ben worked the case.
 
 | # | Under line | Shot | Prompt |
@@ -181,7 +181,8 @@ Goes with the rewritten scripts in `2026-12-15-scripts-rewrite.md`. #13 has its 
 - No MLB, Braves or Truist Park logos, uniforms or footage. Generic ballpark only.
 - Hook text "Hit at a ballgame. Your fault?" from frame 1.
 - "Not so fast" gets a 1 s beat and a gavel sound.
-- Keep "claims" in the caption. The case is undecided.
+- Keep "claims" in the caption. The case is undecided, so nothing that implies she won.
+- Don't use Ben's "no special baseball rule" take (inaccurate). Don't name the game number; sources conflict.
 
 | # | Under line | Shot | Prompt |
 |---|-----------|------|--------|
