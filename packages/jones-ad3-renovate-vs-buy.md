@@ -26,7 +26,7 @@ The usable take is 0:52.9 to 1:10.2, plus the CTA at 1:39.4 to 1:46.5. Everythin
 ## Hook Cuts (spoken words only)
 | Hook | Script Line | Source Cut | Notes |
 |---|---|---|---|
-| H1 payoff | They have that new house feel with the same low interest rate. | 1:07.9 to 1:10.2 (trim "and") | Shortest, most direct. Body skips this line later. |
+| H1 payoff | They have that new house feel with the same low interest rate. | 1:06.6 to 1:10.2 (trim "and") | Shortest, most direct. Body skips this line later. |
 | H2 decision | This homeowner decided instead of going and getting a higher interest rate, looking for a new property, they just wanted to invest in their original property and make it a new home. | 0:56.2 to 1:02.9 (trim "where") | The story in one line. |
 | H3 as filmed | Hey, this is Josh with Jones Contracting. We're out here in Comer, Georgia today, | 0:52.9 to 0:57.0 | Straight intro, plays the take in order. |
 | H4 optional | We put money into this house, they have a new house, two extra bedrooms, and kept their same interest rate. | 0:10.3 to 0:16.4 | Said while setting up, before the real take. Check framing, eyeline and audio before using. |
