@@ -22,6 +22,16 @@
 - You'll stop paying for leads nobody calls back.
 - You'll see your own spa and your own staff in your ads.
 
+**Active clients (from Dexter, 2026-12-17)**
+- 26 Foot and Ankle (26footandankle.com), podiatry
+- Arch Ortho Spine (archorthospine.com), orthopedics and spine
+- Flint Family Chiropractic (flintfamilychiropractic.com), chiropractic
+- Jones Contracting (jonescontractingga.com), home remodeling
+- SDA CPA Group (sdacpa.com), accounting
+- Windham Law (windhamlaw.com), law firm
+
+These show who trusts Patrick (healthcare, home services, professional services). They don't show results yet. None of their ad accounts are connected to Meta Ads or Atria here, so lead and cost per lead numbers have to come from Patrick or the clients.
+
 **Gaps**
 - No results on the site (leads, booked consults, cost per lead). One case study with numbers would back up the H1, "Social Media That Actually Brings You Customers."
 - Patrick's background is only "years behind the camera." Years in business, number of clients served or past brands would make him a stronger authority.
