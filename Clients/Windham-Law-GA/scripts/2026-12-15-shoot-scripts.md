@@ -76,7 +76,7 @@ Reference: https://www.youtube.com/shorts/P2g3k0KpwXQ
 | ~0:05 | Firm: on the left-turning car | Clip ~7:38 / audio 1:10:09 | Ben | Cut A, check audio for exact words |
 | ~0:05 | Split: "I'm gonna put it on both of them... 50% or more" | Clip ~8:28 / audio 1:10:59 | Ben | Cut B. Ties to Roadmap #16 (partly at fault) |
 
-**Flags:** Cut B is the better paid test, since it speaks to people who think a shared-fault crash means no case.
+**Flags:** In take 2 Ben tells the left-turning driver they'd likely be found 50% or more at fault. In Georgia that means no recovery, so run #4 as a straight-answer trust video, not a "partly at fault" ad.
 
 ### Clip: RFM3908 | Idea 5: E-bike on the sidewalk
 Reference: https://www.youtube.com/shorts/FHRs3dYYO1M
@@ -100,7 +100,7 @@ Reference: https://www.youtube.com/shorts/QyFNC3vix0g
 | 0:00 | Reference clip | n/a | Postal truck and turning car | Under 5 s |
 | ~0:05 | "who was at the stop sign first" | Clip ~13:52 / audio 1:16:23 | Ben | Single take |
 
-**Flags:** The take sits at the very end of the clip. Check that it isn't cut off.
+**Flags:** The transcript shows the take complete (13:42 to 14:07, clip ends 14:12).
 
 ---
 

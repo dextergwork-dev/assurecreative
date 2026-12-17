@@ -41,42 +41,42 @@ Goes with the rewritten scripts in `2026-12-15-scripts-rewrite.md`. #13 has its 
 |---|-----------|------|--------|
 | R1-1 | Hook (if reference not cleared) | Bucket truck at work | Vertical 9:16 shot of an unbranded white utility bucket truck parked on a two-lane road shoulder, the bucket raised near power lines, orange cones around it, overcast daylight, static wide shot, no workers visible in detail |
 | R1-2 | Hook (if reference not cleared) | Semi approaching | Vertical 9:16 low angle shot of an unbranded semi truck approaching on a two-lane highway toward a parked utility truck with cones, slight motion blur, tense mood, overcast light |
-| R1-3 | "Both drivers were on the clock" | Two work vehicles | Vertical 9:16 split composition of an unbranded semi truck cab on the left and a utility bucket truck on the right, both parked, golden hour, symmetrical framing |
-| R1-4 | "The companies they work for" | Two office buildings | Vertical 9:16 slow crane up over two plain unmarked corporate buildings side by side at dusk, lit windows, no signs |
+| R1-3 | "you've got a trucker, he's taking a left" | Two work vehicles | Vertical 9:16 split composition of an unbranded semi truck cab on the left and a utility bucket truck on the right, both parked, golden hour, symmetrical framing |
+| R1-4 | Closing text "The company can be on the hook too" | Two office buildings | Vertical 9:16 slow crane up over two plain unmarked corporate buildings side by side at dusk, lit windows, no signs |
 
 ### #2 Sedan ignores the wide-turn warning
 | # | Under line | Shot | Prompt |
 |---|-----------|------|--------|
 | R2-1 | Hook | Trailer warning | Vertical 9:16 close-up of the rear of an unbranded semi trailer with a blank yellow warning sign and reflective tape, city intersection behind, daylight, slow push in, sign has no readable text |
 | R2-2 | Hook (if reference not cleared) | Wide turn | Vertical 9:16 overhead drone shot of a semi truck making a wide right turn at a city intersection while a small sedan pulls into the gap on its right side, daylight, slow motion |
-| R2-3 | "That's their opinion, not the jury's" | Jury box | Vertical 9:16 slow dolly past an empty jury box in a wood-paneled courtroom, soft window light, no people |
+| R2-3 | "any jury, any state" / "a jury is going to find negligence" | Jury box | Vertical 9:16 slow dolly past an empty jury box in a wood-paneled courtroom, soft window light, no people |
 
 ### #3 Car squeezes between trucks (organic)
 | # | Under line | Shot | Prompt |
 |---|-----------|------|--------|
 | R3-1 | Hook (if reference not cleared) | Squeeze | Vertical 9:16 drone shot of a small car squeezing into a narrow gap between two unbranded semi trucks on a multi-lane highway, daylight, tense, slow motion |
-| R3-2 | "I'll tell you that straight" | Desk | Vertical 9:16 shot of a lawyer's desk with an open legal pad and pen, warm lamp light, slow push in, no people |
+| R3-2 | Closing text "A straight answer on your case" | Desk | Vertical 9:16 shot of a lawyer's desk with an open legal pad and pen, warm lamp light, slow push in, no people |
 
 ### #4 Racing the yellow light
 | # | Under line | Shot | Prompt |
 |---|-----------|------|--------|
 | R4-1 | Hook | Yellow light | Vertical 9:16 low angle close-up of a traffic light switching from green to yellow against a dusk sky, cars blurred below, slow motion |
 | R4-2 | Hook (if reference not cleared) | Left turn | Vertical 9:16 overhead drone shot of a city intersection at dusk, one car turning left as another car speeds straight through on yellow, the cars near each other, motion blur, no impact |
-| R4-3 | "Less than 50% at fault" | Split pie | Vertical 9:16 minimal studio shot of a white ceramic plate with a round cake cut into two uneven slices on a dark background, top-down, slow rotation, no text |
+| R4-3 | "50% or more at fault" | Split pie | Vertical 9:16 minimal studio shot of a white ceramic plate with a round cake cut into two uneven slices on a dark background, top-down, slow rotation, no text |
 
 ### #5 E-bike on the sidewalk
 | # | Under line | Shot | Prompt |
 |---|-----------|------|--------|
 | R5-1 | Hook (if reference not cleared) | E-bike | Vertical 9:16 tracking shot of an e-bike rider seen from behind riding fast along a suburban sidewalk past driveways, daylight, rider's face not visible, motion blur |
-| R5-2 | "The car still has to look" | Driveway | Vertical 9:16 shot from inside a car backing out of a residential driveway, view through the rear window toward the sidewalk, daylight, slow |
-| R5-3 | "Prove what really happened" | Doorbell cam | Vertical 9:16 wide fisheye shot in the style of a doorbell camera looking at a suburban sidewalk and driveway, daylight, slight distortion, no people, no timestamp text |
+| R5-2 | "a duty to look both ways and yield" | Driveway | Vertical 9:16 shot from inside a car backing out of a residential driveway, view through the rear window toward the sidewalk, daylight, slow |
+| R5-3 | "you're going 22 miles an hour" (alt) | Doorbell cam | Vertical 9:16 wide fisheye shot in the style of a doorbell camera looking at a suburban sidewalk and driveway, daylight, slight distortion, no people, no timestamp text |
 
 ### #6 Stop-sign right of way
 | # | Under line | Shot | Prompt |
 |---|-----------|------|--------|
 | R6-1 | Hook | Four-way stop | Vertical 9:16 drone shot over a quiet four-way stop intersection in a Georgia neighborhood, two vehicles stopped at opposite signs, daylight, slow orbit |
-| R6-2 | "Witnesses, video, the damage on the cars" | Evidence | Vertical 9:16 close-up of a phone on a car seat playing blurry dashcam footage of an intersection, shallow depth of field, no readable text |
-| R6-3 | "The damage on the cars" | Dented bumper | Vertical 9:16 close-up of a dented car front bumper and cracked headlight in a parking lot, overcast light, slow push in, no plate |
+| R6-2 | Closing text "Witnesses and video prove it" | Evidence | Vertical 9:16 close-up of a phone on a car seat playing blurry dashcam footage of an intersection, shallow depth of field, no readable text |
+| R6-3 | "then it's on you" (alt) | Dented bumper | Vertical 9:16 close-up of a dented car front bumper and cracked headlight in a parking lot, overcast light, slow push in, no plate |
 
 ---
 

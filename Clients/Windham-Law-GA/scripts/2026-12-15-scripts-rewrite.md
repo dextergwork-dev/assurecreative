@@ -11,60 +11,69 @@ Each script is rewritten to hit one avatar, one angle and one mechanism from the
 
 ## Reactions
 
+All six now use Ben's exact words from the RFM3908 transcript (keeper takes only). The research shows up in the on-screen hook and the closing text card, not in new spoken lines, so no pickups are needed. Full word-for-word lines are in each editor table.
+
 ### #1 Semi hits bucket truck
 **Avatar:** People hit by a truck or a work vehicle (C)
 **Angle:** You'll go after the company, not just the driver (Roadmap #4)
 **Mechanism:** M3 Company Behind the Driver
 
-On-screen hook: Who pays when two work trucks collide?
-Ben: This one's a close call, and there are arguments on both sides. But here's what most people miss. Both of these drivers were on the clock. That means you're not just looking at the drivers. You're looking at the companies they work for, and their insurance.
-Close: Hit by someone driving for work? Give me a call.
+On-screen hook: Who's at fault when a semi hits a bucket truck?
+Ben (take 2, 1:47): "So I think that's kind of a close call... my first reaction is, I can see arguments on both sides."
+Closing text: Hit by a work truck? The company can be on the hook too.
+CTA: Give me a call.
 
-### #2 Sedan ignores the wide-turn warning
+### #2 Sedan vs semi on a wide turn
 **Avatar:** People the insurer blamed for the crash (B)
 **Angle:** You can still get paid even if they say it was your fault (Roadmap #3)
 **Mechanism:** M2 Fault Flip
 
-On-screen hook: The truck had a warning sign. Is the car still owed?
-Firm cut: I don't see how it's a close call. A truck driver has to make that turn safely, sign or no sign.
-Soft cut: More likely than not, the trucker was negligent. A warning on the back of a trailer doesn't move the fault to you.
-Close: If the insurance company already told you it's your fault, that's their opinion, not the jury's. Give me a call.
+On-screen hook: Hit by a truck making a wide turn. Whose fault?
+Ben, firm (4:20): "But guys, I don't see how it's a close call... any jury, any state, is going to find more likely than not that the trucker was negligent."
+Ben, soft (3:38): "Look, nobody said driving one of those things was easy... more likely than not, that the trucker was negligent."
+Closing text: Told it was your fault? A jury may see it differently.
+CTA: Give me a call.
 
-### #3 Car squeezes between trucks (organic only)
+### #3 Car in a trucker's blind spot (organic only)
 **Avatar:** Drivers sharing the road with trucks (trust builder, not intake)
 **Angle:** You'll get a straight read on your case (Roadmap #1)
 **Mechanism:** M7 Ben handles it himself
 
-On-screen hook: A trial lawyer calls it straight
-Ben: This ain't a close call. I put this on the passenger vehicle. And I'll tell you that straight, because a lawyer who tells you what you want to hear isn't helping you.
-Close: You'll get an honest read on your case. Give me a call.
+On-screen hook: Car in a trucker's blind spot. Who's liable?
+Ben (5:50): "This ain't a close call... I put this on the passenger vehicle, not on the trucker."
+Closing text: A straight answer on your case, even when it's not the one you want.
+CTA: Give me a call.
 
 ### #4 Racing the yellow light
+**Avatar:** People who want an honest read before they hire a lawyer (trust builder)
+**Angle:** You'll get a straight read on your case (Roadmap #1)
+**Mechanism:** M7 Ben handles it himself
+
+On-screen hook: Racing the yellow light. Who's at fault?
+Ben, firm (7:31): "I'm going to put this on the car turning left."
+Ben, split (8:21): "Golly, I'm gonna put it on both of them... you're probably gonna be found 50% or more at fault for turning left in front of somebody."
+Closing text: A straight answer on your case. Free consultation.
+CTA: Give me a call.
+
+### #5 E-bike on the sidewalk
 **Avatar:** People the insurer blamed for the crash (B)
 **Angle:** You can still get paid even if you were partly at fault (Roadmap #16)
 **Mechanism:** M2 Fault Flip
 
-On-screen hook: Both drivers ran the yellow. Who gets paid?
-Ben (split cut): I'm gonna put it on both of them. And that matters, because in Georgia you can still recover if you're less than 50% at fault. Your money just gets reduced by your share.
-Close: Partly at fault doesn't mean no case. Give me a call.
-
-### #5 E-bike on the sidewalk
-**Avatar:** People the insurer blamed for the crash (B)
-**Angle:** You'll get a straight read on your case (Roadmap #1)
-**Mechanism:** M2 Fault Flip
-
-On-screen hook: E-bike on the sidewalk at 22 mph. Whose fault?
-Ben: I'm not gonna say slam dunk, and I'm not gonna say close call. The car still has to look before it pulls out. The speed is what the other side will argue, so you need someone who can prove what really happened.
-Close: Hurt on a bike or e-bike? Give me a call.
+On-screen hook: E-bike at 22 mph on the sidewalk. Whose fault?
+Ben (take 2, 12:13): "I'm not gonna say slam dunk. I'm not gonna say close call... I would probably take your case, but... your contributory negligence is going to be rather high in this case."
+Closing text: Partly at fault? You may still have a case.
+CTA: Give me a call.
 
 ### #6 Stop-sign right of way
 **Avatar:** People the insurer blamed for the crash (B)
 **Angle:** You'll prove what really happened (Roadmap #8)
-**Mechanism:** M2 Fault Flip (witnesses, video, experts)
+**Mechanism:** M2 Fault Flip
 
-On-screen hook: Who really had the right of way?
-Ben: It comes down to who was at the stop sign first. And that's exactly what the insurance company will fight about. Witnesses, video, the damage on the cars. That's how you prove it.
-Close: Don't let them decide who was first. Give me a call.
+On-screen hook: Stop sign crash. Who had the right of way?
+Ben (13:42): "I want to know who was at the stop sign first, because I think that's going to make the determination... If you were there before him, then it's on him."
+Closing text: Who was first? Witnesses and video prove it.
+CTA: Give me a call.
 
 ---
 
@@ -177,8 +186,8 @@ Close: If a truck hit you or someone you love, the company has to answer too. Gi
 | 1 | Bucket truck | C | Go after the company | M3 | Paid test |
 | 2 | Wide turn | B | Paid even if blamed | M2 | Paid test |
 | 3 | Squeeze between trucks | Trust | Straight read | M7 | Organic |
-| 4 | Yellow light | B | Partly at fault | M2 | Paid test |
-| 5 | E-bike | B | Straight read | M2 | Organic, then boost |
+| 4 | Yellow light | Trust | Straight read | M7 | Organic, then boost |
+| 5 | E-bike | B | Partly at fault | M2 | Paid test |
 | 6 | Stop sign | B | Prove what happened | M2 | Organic, then boost |
 | 7 | After a crash | New victims | Talk to Ben | M7, M8 | Paid, cold traffic |
 | 8 | Myth vs Fact: cars | B | Paid even if blamed | M2, M1 | Paid, 7 hooks |
@@ -189,7 +198,6 @@ Close: If a truck hit you or someone you love, the company has to answer too. Gi
 | 13 | Georgia Southern | C | Go after the company | M3, M5 | Ben decides |
 
 **Confirm before publishing**
-- #4: the "less than 50% at fault" line. Georgia bars recovery at 50% or more, so check Ben's wording.
 - #7: the "about 90% of our cases" line.
 - #8: the $7.5M rear-end case, and whether it's the same case as the $7.5M on a $25K policy on the site.
-- #1, #3, #5, #6: the added lines weren't in Ben's takes. Use them as captions or VO, or pick them up on the next shoot.
+- Reactions #1 to #6: Ben's words are used as filmed. The only added copy is on-screen text.
