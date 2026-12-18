@@ -8,7 +8,7 @@
 | **Angle** | You won't pay for another agency that doesn't deliver. |
 | **Mechanism** | The risk reversal, backed by how Assure works: filmed in person at your business, Meta ads from the same shoot, every lead called within 5 minutes. |
 | **Awareness Level** | Product aware. They've tried agencies and believe "agencies don't work." |
-| **Why we testing it?** | The longest-running competitor statics with this offer do two things: they make the guarantee the biggest line on the ad, and their top performer adds a real client's face and result. Elevate's "Dr. Jet went from 95 to 250 visits" static ran 180 days. Cole Gordon's plain "or you pay nothing" static ran 179 days. Version A tests the offer alone; version B tests adding a real Assure client result. Our window (6 months) is longer than most competitors', so the timeline shows owners what happens each step: the shoot in month 1, leads in month 2, and the guarantee at month 6. |
+| **Why we testing it?** | The longest-running competitor statics with this offer do two things: they make the guarantee the biggest line on the ad, and their top performer adds a real client's face and result. Elevate's "Dr. Jet went from 95 to 250 visits" static ran 180 days. Cole Gordon's plain "or you pay nothing" static ran 179 days. Version A tests the offer alone; version B tests adding a real Assure client result. Our window (6 months) is longer than most competitors', so version B leans on a fast real result (10 new patients in the first month) to show owners things move early. |
 
 | | |
 |---|---|
@@ -40,14 +40,12 @@ From Atria's ad library. Days running is the best sign an ad works: advertisers 
 | Position | Version A | Version B |
 |---|---|---|
 | Top (small serif) | Hiring an agency is a risk. So we take it *on.* | Hiring an agency is a risk. So we take it *on.* |
-| Timeline line 1 (medium) | **Month 1:** We film at your business. | **Month 1:** We film at your business. |
-| Timeline line 2 (medium) | **Month 2:** Your first leads come in. | **Month 2:** Your first leads come in. |
-| Timeline line 3 (hero, biggest) | **Month 6:** A return, or it's *on us.* | **Month 6:** A return, or it's *on us.* |
-| Middle (small) | Booked clients and online sales from our ads both count. | Option B1: 26 Foot & Ankle got 10 new patients in their first month. Option B2: Jones Contracting made $75K from $15K in ads over a couple of months. |
+| Hero (biggest line) | A return in 6 months, or it's *on us.* | A return in 6 months, or it's *on us.* |
+| Middle (small) | Booked clients and online sales from our ads both count. | 26 Foot & Ankle got 10 new patients in their first month. |
 | Bottom (small, 3 points) | Filmed at your business · Every lead called in 5 minutes · One business per town | Filmed at your business · Every lead called in 5 minutes · One business per town |
 | CTA (button) | Book a free call | Book a free call |
 
-Before version B goes live: confirm the client is OK being named and shown, swap "a couple of months" for the exact number if Patrick has it, and get a real photo of the owner at their business from an Assure shoot (the doctor for B1, the Jones owner on a job site for B2).
+Before version B goes live: confirm 26 Foot & Ankle is OK being named and shown, and get a photo of the doctor at the practice from an Assure shoot.
 
 ## Design system (Assure HiFi system)
 
@@ -55,7 +53,7 @@ Before version B goes live: confirm the client is OK being named and shown, swap
 |---|---|
 | Background | Top 55%: Bone #F4EFE8. Bottom 45%: a real photo |
 | Ink | Assure navy #0B1D37 |
-| Accent | Champagne #C9A97A, only for the italic words, the "Month 1 / 2 / 6" labels and the button |
+| Accent | Champagne #C9A97A, only for the italic words and the button |
 | Hero font | Instrument Serif or Cormorant Garamond, high contrast, about twice the size of the top line |
 | Body font | Inter or Instrument Sans, small, navy at 80% |
 | Bottom points | Small caps sans, letter-spaced, separated by thin dots. No icons |
@@ -66,8 +64,8 @@ Before version B goes live: confirm the client is OK being named and shown, swap
 
 | Zone | Version A | Version B |
 |---|---|---|
-| Top (bone) | Logo top left. Small serif top line. Below it, the three timeline lines stacked with a thin champagne rule between them. Month labels in small caps champagne. Month 1 and 2 at medium size; Month 6 is the hero, about twice as big. Middle line under the timeline. | Same, with the client result as the middle line. |
-| Bottom (photo) | Real behind-the-scenes still of Patrick filming at a client's business: camera on shoulder, client in frame, warm light. | Real photo of the client owner at their business, from an Assure shoot (26 Foot & Ankle doctor for B1, Jones owner on a job site for B2). Name and business in a small caption. |
+| Top (bone) | Logo top left. Small serif top line. Hero offer line below it, about twice the size of the top line. Middle line under the hero. | Same, with the client result as the middle line. |
+| Bottom (photo) | Real behind-the-scenes still of Patrick filming at a client's business: camera on shoulder, client in frame, warm light. | Real photo of the 26 Foot & Ankle doctor at the practice, from an Assure shoot. Name and "26 Foot & Ankle" in a small caption. |
 | Bottom edge | Navy gradient. The three points in small caps in bone, then a champagne pill button: "Book a free call." | Same. |
 
 | Remove | Images |
@@ -76,7 +74,7 @@ Before version B goes live: confirm the client is OK being named and shown, swap
 
 ## Copy rules
 
-- The timeline has to read in one second, top to bottom. Month 6 is the biggest line, and nothing else competes with it.
+- The hero line has to read in one second. Nothing else on the ad competes with it.
 - No numbers, charts or results that aren't real.
 
 ## Competitor statics (for the offer only, not the look)
