@@ -1,4 +1,4 @@
-# Editor Brief v2: "Hiring an agency is a risk. So we take it on."
+# Editor Brief: "Hiring an agency is a risk. So we take it on."
 
 | Field | Value |
 |---|---|
@@ -14,7 +14,6 @@
 |---|---|
 | **Client** | Assure Creative |
 | **Deliverable** | Branded static, 1080 x 1350 (4:5), PNG |
-| **Draft reviewed** | https://next.frame.io/project/9e3b1e9b-29ec-4e69-bc55-de759f0f754d/view/c2dc1538-2c30-443b-8bf3-ef76f41c78b4 |
 | **Look** | HiFi. Editorial and premium. Same Assure colors and fonts as our other statics, so the feed looks like one brand |
 | **Note for the editor** | Patrick says take Christmas off. This can wait until after the holiday. |
 
@@ -65,9 +64,7 @@ Before this goes live: confirm 26 Foot & Ankle is OK being named and shown, and 
 | Bottom (photo) | Real photo of the 26 Foot & Ankle doctor at the practice, from an Assure shoot. Name and "26 Foot & Ankle" in a small caption. |
 | Bottom edge | Navy gradient. The three points in small caps in bone, then a champagne pill button: "Book a free call." |
 
-| Remove | Images |
-|---|---|
-| The stock camera and laptop, the rising-chart graphic, the yellow highlight pill, the slanted text, the icon trio and the blue underline. No checkmark emojis, red "X" icons or "GUARANTEED" banners. | Real Assure stills only. If there's no photo yet, leave a marked gray box. No AI or stock. |
+**Images:** real Assure stills only. If there's no photo yet, leave a marked gray box. No AI or stock images, checkmark emojis, icons or "GUARANTEED" banners.
 
 ## Copy rules
 
