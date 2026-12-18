@@ -76,7 +76,7 @@ Version B can't go live until we have a real client result and the client's OK. 
 - The hero line has to read in one second. Nothing else on the ad competes with it.
 - No numbers, charts or results that aren't real.
 
-## Competitor statics to look at (see how they show it, then look different)
+## Competitor statics (for the offer only, not the look)
 
 | Competitor | Ad | Days | Image |
 |---|---|---|---|
@@ -87,16 +87,18 @@ Version B can't go live until we have a real client result and the client's OK. 
 | Smarcomms | "14-Day Money Back Guarantee" | 185 | https://cdn.tryatria.com/adfiles/m1561987438620917_fx2cNuXrdjs.jpeg |
 | COAD (performance agency) | Case study with real photos: the team at an awards night plus the client's before and after. Closest to the HiFi version B | 219 | https://cdn.tryatria.com/adfiles/m2803407436660829_yY7YF7POLZk.jpeg |
 
-## Design inspo from agency ads (copy the layouts, not their images)
+## HiFi design inspo from agencies (copy the layouts, not their images)
 
-| Use it for | Agency | Days | Image |
+Superside (creative agency) and Wistia (video platform for marketers) both sell to marketers and business owners, and both run HiFi statics for months. This is the look to match.
+
+| Use it for | Agency | Days running | Image |
 |---|---|---|---|
-| Real photos plus a client result (version B) | COAD | 219 | https://cdn.tryatria.com/adfiles/m2803407436660829_yY7YF7POLZk.jpeg |
-| Real photos of a real business instead of stock | Elevate Marketing Solutions | 121 | https://cdn.tryatria.com/adfiles/m1963829164392860_aDvVC4nQoIs.jpeg |
-| Client face and one specific result | Elevate Marketing Solutions | 180 | https://cdn.tryatria.com/adfiles/m908238788795115_DdKDRv_HRNg.jpeg |
-| One clean focus, dark ground, single button | Smarcomms | 185 | https://cdn.tryatria.com/adfiles/m1561987438620917_fx2cNuXrdjs.jpeg |
-
-Take the structure from these. Keep Assure's own HiFi look (bone, navy, serif), since none of these agencies use it.
+| Cream ground, big serif headline, one italic word ("every *time.*"). Closest to our system | Superside | 112 | https://cdn.tryatria.com/adfiles/m1191526326464228_f_wlw4pntHI.jpeg |
+| Full-bleed real photo, serif headline with an italic line, one pill button | Superside | 156 | https://cdn.tryatria.com/adfiles/m1338525638140824_ZjSYs5Jp7Gc.jpeg |
+| Dark ground, huge headline, one pill button. Model for the hero line | Superside | 191 | https://cdn.tryatria.com/adfiles/m1669328274488214_f1u07abqixs.jpeg |
+| Light ground, big type, one object as the hero, lots of space | Superside | 232 | https://cdn.tryatria.com/adfiles/m924225476646203_Aa5aD44Sk20.jpeg |
+| Real person on screen inside a clean frame, cream ground | Wistia | 59 | https://cdn.tryatria.com/adfiles/m1130245328749645_b4EycPwjLJo.jpeg |
+| Real person in a video frame beside the headline | Wistia | 287 | https://cdn.tryatria.com/adfiles/m1269178678440918_jVI-LCrzDPw.jpeg |
 
 ## Guarantee terms (internal, confirmed by Patrick 2026-12-18)
 
