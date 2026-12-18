@@ -23,7 +23,7 @@
 |---|---|
 | Guarantee | Real. Patrick will honor it. |
 | "A return" | Our ads convert something for the client: new clients, new buyers or new checkouts. |
-| "We work free" | If there's no return in 90 days, the client's payments are refunded. |
+| "We work free" | If there's no return in 30 days, the client's payments are refunded. |
 
 ## Copy
 
@@ -31,7 +31,7 @@
 |---|---|
 | Top (small label) | Hiring an agency is a risk. |
 | Headline (big) | So we take it *on.* |
-| Offer line (medium) | New clients in 90 days, or it's *on us.* |
+| Offer line (medium) | New clients in 30 days, or it's *on us.* |
 | What counts (small) | New clients. New buyers. New checkouts. From our ads, or you don't pay. |
 | Bottom (small, 3 points) | Filmed at your business · Every lead called in 5 minutes · Results reviewed monthly |
 | CTA (button) | Book a free call |
@@ -44,7 +44,7 @@
 |---|---|
 | Background | Top 55%: Bone #F4EFE8. Bottom 45%: a real behind-the-scenes photo |
 | Ink | Assure navy #0B1D37 |
-| Accent | Champagne #C9A97A, only for the italic word, the "90" and the button |
+| Accent | Champagne #C9A97A, only for the italic word, the "30" and the button |
 | Headline font | Instrument Serif or Cormorant Garamond, high contrast, "on." in italic |
 | Body font | Inter or Instrument Sans, small, navy at 80% |
 | Bottom points | Small caps sans, letter-spaced, separated by thin dots. No icons |
@@ -55,7 +55,7 @@
 
 | Zone | What goes there |
 |---|---|
-| Top (bone) | Logo top left. Small label "Hiring an agency is a risk." Big serif headline "So we take it *on.*" Under it, the offer line, with "90 days" set larger in champagne serif and "on us." in italic. The "What counts" line below in small sans. |
+| Top (bone) | Logo top left. Small label "Hiring an agency is a risk." Big serif headline "So we take it *on.*" Under it, the offer line, with "30 days" set larger in champagne serif and "on us." in italic. The "What counts" line below in small sans. |
 | Bottom (photo) | Real behind-the-scenes still of Patrick filming at a client's business: camera on shoulder, client in frame, warm light. Navy gradient at the very bottom so the three points read in bone. |
 | Bottom edge | The three points in small caps, then a champagne pill button: "Book a free call." |
 
