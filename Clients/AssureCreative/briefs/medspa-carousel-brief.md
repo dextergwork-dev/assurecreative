@@ -28,14 +28,14 @@ Assure's open lane is **real footage of real people**. No competitor sells filmi
 | Element | Spec |
 |---|---|
 | Background | Bone #F4EFE8 (slides 1 to 6) |
-| Ink | Assure navy #0B1D37, taken from the draft logo. Use it for headlines, numerals and the CTA slide background |
+| Ink | Assure navy #0B1D37. Use it for headlines, numerals and the CTA slide background |
 | Accent | Champagne #C9A97A, only for the italic word, stars and the button |
 | Headline font | Instrument Serif or Cormorant Garamond, high contrast, with one word in italic per headline |
 | Body font | Inter or Instrument Sans, regular, small, navy at 80% |
 | Labels | Small caps sans, letter-spaced: "POST IDEA 01 / 05" |
 | Numerals | Big serif 01 to 05, about 220 px, champagne or navy at 15% behind the headline |
 | Images | Real stills from Assure shoots in a thin cream "print" frame or a rounded phone frame. Light film grain at about 5% |
-| Logo | Small Assure logo on slides 1 and 7 only. Remove the feather watermark everywhere |
+| Logo | Small Assure logo on slides 1 and 7 only |
 
 **Images:** use real stills only. The portfolio has no med spa footage yet, so for now use clinic stills from client shoots that read as spa-neutral: treatment rooms, consult chairs, hands, check-in desks, team setup. No faces from other niches unless the client approved it. Ask Patrick for any med spa footage. If a slide has no real still yet, leave a marked gray box, not an AI image.
 
