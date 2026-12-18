@@ -109,5 +109,6 @@ Superside (creative agency) and Wistia (video platform for marketers) both sell 
 | Guarantee | Real. Patrick will honor it. Window is 6 months (updated by Patrick, Dec 18). |
 | "A return" | Our ads convert something for the client: new clients, new buyers or new checkouts. |
 | "It's on us" | If there's no return in 6 months, the client's payments are refunded. Ad spend is paid to Meta directly. |
+| Month 1 | Usually onboarding, the first shoot and editing everything. Ads launch after that. |
 | Leads | Assure brings in leads within 60 days or less. That's not a promise of a return, so it's never worded as a guarantee. |
 | Next step | Patrick is working on getting the 6 months down. Update the hero line when he does. |
