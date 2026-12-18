@@ -69,7 +69,23 @@
 - Keep the "What counts" line on the graphic so the offer is specific. Full terms (refund, ad spend paid to Meta) are explained on the call.
 - No numbers, charts or results that aren't real.
 
-## Inspo (copy the layouts, not their images)
+## Competitor ads (same offer or same kind of agency)
+
+All are live in the Meta Ad Library (US, Dec 2026). We checked the headlines only, so open each one to see the visual. Use them to see how the guarantee is usually shown, then make ours look different: HiFi, real footage, no bold yellow "OR YOU DON'T PAY" banners.
+
+| What it shows | Competitor | Their headline | Link |
+|---|---|---|---|
+| Same offer, almost word for word | Client Acquisition Experts (home services) | "Hit our agreed 90-day target, or we work free." | https://www.facebook.com/ads/library/?id=1168805498972768 |
+| Same 30-day window | BluePrint Media (remodelers) | "5 High-Ticket Remodels in 30 Days or You Don't Pay" | https://www.facebook.com/ads/library/?id=1505560321760420 |
+| Fastest window in the market | CR8 (contractors) | "Bid Appointments in 14 Days Or Money Back" | https://www.facebook.com/ads/library/?id=2290965404794708 |
+| Refund framing | AIO Marketing Solutions (contractors) | "Contractors: Get More High Paying Jobs or We Refund." | https://www.facebook.com/ads/library/?id=1466201558430319 |
+| Guarantee for practices | Elevate Marketing Solutions (chiro) | "Your Next 40 New Patients, Guaranteed" | https://www.facebook.com/ads/library/?id=1155249934089855 |
+| Guarantee for med spas | MedSpa Max | "25-30 Qualified Appointments Or You Don't Pay" | https://www.facebook.com/ads/library/?id=1169190092425462 |
+| Same objection, no guarantee | Vince Claps (law firms) | "PSA: You Don't Need Another Agency" | https://www.facebook.com/ads/library/?id=2230920024494257 |
+| Agency selling content like us | Danilo Burnett (law firms) | "Done-for-you social media for law firms" | https://www.facebook.com/ads/library/?id=1177675691624732 |
+| Agency selling content like us | JAMD Productions (spa and beauty) | "Keep Your Books Full From Social" | https://www.facebook.com/ads/library/?id=1192752349845276 |
+
+## Design inspo (copy the layouts, not their images)
 
 | Use it for | Reference | Link |
 |---|---|---|
