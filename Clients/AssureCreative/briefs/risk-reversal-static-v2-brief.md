@@ -43,11 +43,11 @@ From Atria's ad library. Days running is the best sign an ad works: advertisers 
 | Timeline line 1 (medium) | **Month 1:** We film at your business. | **Month 1:** We film at your business. |
 | Timeline line 2 (medium) | **Month 2:** Your first leads come in. | **Month 2:** Your first leads come in. |
 | Timeline line 3 (hero, biggest) | **Month 6:** A return, or it's *on us.* | **Month 6:** A return, or it's *on us.* |
-| Middle (small) | Booked clients and online sales from our ads both count. | "[Client name] got [X] new [clients / jobs / patients] in their first [Y] days." (CONFIRM: real numbers from Patrick's ad accounts, client's OK to use their name and photo) |
+| Middle (small) | Booked clients and online sales from our ads both count. | 26 Foot & Ankle got 10 new patients in their first month. |
 | Bottom (small, 3 points) | Filmed at your business · Every lead called in 5 minutes · One business per town | Filmed at your business · Every lead called in 5 minutes · One business per town |
 | CTA (button) | Book a free call | Book a free call |
 
-Version B can't go live until we have a real client result and the client's OK. Don't use a placeholder number.
+Before version B goes live: confirm 26 Foot & Ankle is OK being named and shown, and get a photo of the doctor at the practice from an Assure shoot.
 
 ## Design system (Assure HiFi system)
 
@@ -67,7 +67,7 @@ Version B can't go live until we have a real client result and the client's OK. 
 | Zone | Version A | Version B |
 |---|---|---|
 | Top (bone) | Logo top left. Small serif top line. Below it, the three timeline lines stacked with a thin champagne rule between them. Month labels in small caps champagne. Month 1 and 2 at medium size; Month 6 is the hero, about twice as big. Middle line under the timeline. | Same, with the client result as the middle line. |
-| Bottom (photo) | Real behind-the-scenes still of Patrick filming at a client's business: camera on shoulder, client in frame, warm light. | Real photo of the client (the owner) at their business, from an Assure shoot. Their name and business in a small caption. |
+| Bottom (photo) | Real behind-the-scenes still of Patrick filming at a client's business: camera on shoulder, client in frame, warm light. | Real photo of the 26 Foot & Ankle doctor at the practice, from an Assure shoot. Name and "26 Foot & Ankle" in a small caption. |
 | Bottom edge | Navy gradient. The three points in small caps in bone, then a champagne pill button: "Book a free call." | Same. |
 
 | Remove | Images |
@@ -112,4 +112,5 @@ Superside (creative agency) and Wistia (video platform for marketers) both sell 
 | "It's on us" | If there's no return in 6 months, the client's payments are refunded. Ad spend is paid to Meta directly. |
 | Month 1 | Usually onboarding, the first shoot and editing everything. Ads launch after that. |
 | Leads | Assure brings in leads within 60 days or less. That's not a promise of a return, so it's never worded as a guarantee. |
+| Client result | 26 Foot & Ankle got 10 new patients in their first month (from Patrick, via Dexter, 2026-12-18). |
 | Next step | Patrick is working on getting the 6 months down. Update the hero line when he does. |
