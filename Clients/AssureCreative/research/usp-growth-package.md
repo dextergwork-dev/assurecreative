@@ -34,7 +34,7 @@ These show who trusts Patrick (healthcare, home services, professional services)
 
 **Client results (from Patrick, via Dexter, 2026-12-18)**
 - 26 Foot & Ankle: 10 new patients in their first month.
-- Jones Contracting: $75K in revenue from $15K in ad spend (5x return on ad spend). Time period not confirmed.
+- Jones Contracting: $75K in revenue from $15K in ad spend (5x return on ad spend) over a couple of months. Exact number of months not confirmed.
 
 Confirm both clients are OK being named in ads before using these.
 

@@ -43,11 +43,11 @@ From Atria's ad library. Days running is the best sign an ad works: advertisers 
 | Timeline line 1 (medium) | **Month 1:** We film at your business. | **Month 1:** We film at your business. |
 | Timeline line 2 (medium) | **Month 2:** Your first leads come in. | **Month 2:** Your first leads come in. |
 | Timeline line 3 (hero, biggest) | **Month 6:** A return, or it's *on us.* | **Month 6:** A return, or it's *on us.* |
-| Middle (small) | Booked clients and online sales from our ads both count. | Option B1: 26 Foot & Ankle got 10 new patients in their first month. Option B2: Jones Contracting made $75K from $15K in ads. |
+| Middle (small) | Booked clients and online sales from our ads both count. | Option B1: 26 Foot & Ankle got 10 new patients in their first month. Option B2: Jones Contracting made $75K from $15K in ads over a couple of months. |
 | Bottom (small, 3 points) | Filmed at your business · Every lead called in 5 minutes · One business per town | Filmed at your business · Every lead called in 5 minutes · One business per town |
 | CTA (button) | Book a free call | Book a free call |
 
-Before version B goes live: confirm the client is OK being named and shown, confirm the time period for the Jones result, and get a real photo of the owner at their business from an Assure shoot (the doctor for B1, the Jones owner on a job site for B2).
+Before version B goes live: confirm the client is OK being named and shown, swap "a couple of months" for the exact number if Patrick has it, and get a real photo of the owner at their business from an Assure shoot (the doctor for B1, the Jones owner on a job site for B2).
 
 ## Design system (Assure HiFi system)
 
@@ -113,5 +113,5 @@ Superside (creative agency) and Wistia (video platform for marketers) both sell 
 | Month 1 | Usually onboarding, the first shoot and editing everything. Ads launch after that. |
 | Leads | Assure brings in leads within 60 days or less. That's not a promise of a return, so it's never worded as a guarantee. |
 | Client result | 26 Foot & Ankle got 10 new patients in their first month (from Patrick, via Dexter, 2026-12-18). |
-| Client result | Jones Contracting made $75K from $15K in ads, a 5x return on ad spend (from Patrick, via Dexter, 2026-12-18). Time period not confirmed. |
+| Client result | Jones Contracting made $75K from $15K in ads, a 5x return on ad spend over a couple of months (from Patrick, via Dexter, 2026-12-18). Exact number of months not confirmed. |
 | Next step | Patrick is working on getting the 6 months down. Update the hero line when he does. |
