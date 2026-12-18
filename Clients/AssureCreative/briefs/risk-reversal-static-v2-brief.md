@@ -31,8 +31,8 @@
 |---|---|
 | Top (small label) | Hiring an agency is a risk. |
 | Headline (big) | So we take it *on.* |
-| Offer line (medium) | See a return in 6 months, or we refund every payment. |
-| Terms (tiny) | Return means new clients, buyers or checkouts from our ads. Ad spend is paid to Meta and isn't refunded. |
+| Offer line (medium) | New clients in 6 months, or it's *on us.* |
+| What counts (small) | New clients. New buyers. New checkouts. From our ads, or you don't pay. |
 | Bottom (small, 3 points) | Filmed at your business · Every lead called in 5 minutes · Results reviewed monthly |
 | CTA (button) | Book a free call |
 
@@ -55,7 +55,7 @@
 
 | Zone | What goes there |
 |---|---|
-| Top (bone) | Logo top left. Small label "Hiring an agency is a risk." Big serif headline "So we take it *on.*" Under it, the offer line, with "6 months" set larger in champagne serif. Tiny terms line below. |
+| Top (bone) | Logo top left. Small label "Hiring an agency is a risk." Big serif headline "So we take it *on.*" Under it, the offer line, with "6 months" set larger in champagne serif and "on us." in italic. The "What counts" line below in small sans. |
 | Bottom (photo) | Real behind-the-scenes still of Patrick filming at a client's business: camera on shoulder, client in frame, warm light. Navy gradient at the very bottom so the three points read in bone. |
 | Bottom edge | The three points in small caps, then a champagne pill button: "Book a free call." |
 
@@ -66,7 +66,7 @@
 ## Copy rules
 
 - No em dashes.
-- Keep the terms line on the graphic. A guarantee without terms reads as a gimmick and can get flagged by Meta.
+- Keep the "What counts" line on the graphic so the offer is specific. Full terms (refund, ad spend paid to Meta) are explained on the call.
 - No numbers, charts or results that aren't real.
 
 ## Inspo (copy the layouts, not their images)
