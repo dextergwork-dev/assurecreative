@@ -2,50 +2,58 @@
 
 | Field | Value |
 |---|---|
-| **Ad Concept (Test Type)** | Offer test. One HiFi static that leads with a risk reversal. |
+| **Ad Concept (Test Type)** | Offer test. One HiFi static that leads with a risk reversal, in two versions: A (offer only) and B (offer plus a real client result with the client's photo). |
 | **Desire (LF8)** | Freedom from fear and danger (losing money on another agency); to be superior and winning. |
 | **Avatar** | Service business owners who paid an agency before and got nothing back for it. |
 | **Angle** | You won't pay for another agency that doesn't deliver. |
 | **Mechanism** | The risk reversal, backed by how Assure works: filmed in person at your business, Meta ads from the same shoot, every lead called within 5 minutes. |
 | **Awareness Level** | Product aware. They've tried agencies and believe "agencies don't work." |
-| **Why we testing it?** | "I tried an agency and it didn't work" is the biggest objection in our research. This tests answering it with an offer instead of an explanation. Guarantees are the most common claim in the market (14 competitors), so it also tests whether ours stands out when it's backed by in-person filming. |
+| **Why we testing it?** | The longest-running competitor statics with this offer do two things: they make the guarantee the biggest line on the ad, and their top performer adds a real client's face and result. Elevate's "Dr. Jet went from 95 to 250 visits" static ran 180 days. Cole Gordon's plain "or you pay nothing" static ran 179 days. Version A tests the offer alone; version B tests adding a real Assure client result. |
 
 | | |
 |---|---|
 | **Client** | Assure Creative |
-| **Deliverable** | Branded static, 1080 x 1350 (4:5), PNG |
+| **Deliverable** | Branded static, 1080 x 1350 (4:5), PNG. Two versions (A and B) |
 | **Draft reviewed** | https://next.frame.io/project/9e3b1e9b-29ec-4e69-bc55-de759f0f754d/view/c2dc1538-2c30-443b-8bf3-ef76f41c78b4 |
-| **Look** | HiFi. Editorial and premium. Same system as the Med Spa carousel so the feed looks like one brand |
+| **Look** | HiFi. Editorial and premium. Same system as the Med Spa carousel, so the feed looks like one brand |
 
-## Guarantee terms (confirmed by Patrick, 2026-12-18)
+## What's working for competitors (static image ads only)
 
-| Term | What it means |
-|---|---|
-| Guarantee | Real. Patrick will honor it. |
-| "A return" | Our ads convert something for the client: new clients, new buyers or new checkouts. |
-| "We work free" | If there's no return in 30 days, the client's payments are refunded. |
+From Atria's ad library. Days running is the best sign an ad works: advertisers keep paying for winners.
+
+| Competitor | Static ad | Days running | What we take from it |
+|---|---|---|---|
+| Elevate Marketing Solutions (chiro) | Case study: "Dr. Jet went from 95 to 250 visits a week their first month with us." Client photo, guarantee at the bottom | 180 | A real client's face and a specific result sells the guarantee. This is version B. |
+| Elevate Marketing Solutions | "The first fully 7 figure doctor backed guarantee" over real photos of a busy practice | 121 | Real photos of a real business, not stock. Matches our HiFi direction. |
+| Cole Gordon (closers.io) | Plain bold text: "We pack your calendar with calls or you pay nothing" | 179 | The guarantee alone, big and simple, can run for months. Make our offer line the hero. |
+| Elevate Marketing Solutions | "Marketing companies bring leads. We bring BOOKED PATIENTS." | 97 | Owners care about customers, not leads. Our middle line covers this. |
+| Smarcomms (done-for-you social) | "14-Day Money Back Guarantee" on a dark, clean layout | 185 | A content agency like us using a guarantee, with a clean single focus. |
+
+**What changes in our brief:**
+1. The offer line becomes the biggest line on the ad (Cole Gordon).
+2. Version B adds a real Assure client photo and result (Elevate, 180 days).
+3. Everything else stays HiFi: bone, navy, serif, real footage. Their ads are loud and busy; ours stands out by being clean.
 
 ## Copy
 
-| Position | Copy |
-|---|---|
-| Top (small label) | Hiring an agency is a risk. |
-| Headline (big) | So we take it *on.* |
-| Offer line (medium) | New clients in 30 days, or it's *on us.* |
-| What counts (small) | Booked clients and online sales from our ads both count. |
-| Bottom (small, 3 points) | Filmed at your business · Every lead called in 5 minutes · Results reviewed monthly |
-| CTA (button) | Book a free call |
+| Position | Version A | Version B |
+|---|---|---|
+| Top (small serif) | Hiring an agency is a risk. So we take it *on.* | Hiring an agency is a risk. So we take it *on.* |
+| Hero (biggest line) | Your first new client in 30 days, or it's *on us.* | Your first new client in 30 days, or it's *on us.* |
+| Middle (small) | Booked clients and online sales from our ads both count. | "[Client name] got [X] new [clients / jobs / patients] in their first [Y] days." (CONFIRM: real numbers from Patrick's ad accounts, client's OK to use their name and photo) |
+| Bottom (small, 3 points) | Filmed at your business · Every lead called in 5 minutes · One business per town | Filmed at your business · Every lead called in 5 minutes · One business per town |
+| CTA (button) | Book a free call | Book a free call |
 
-"Real numbers" becomes "Every lead called in 5 minutes" and "Results reviewed monthly". Both are things Assure really does, and they give the guarantee something to stand on.
+Version B can't go live until we have a real client result and the client's OK. Don't use a placeholder number.
 
 ## Design system (same as the Med Spa carousel)
 
 | Element | Spec |
 |---|---|
-| Background | Top 55%: Bone #F4EFE8. Bottom 45%: a real behind-the-scenes photo |
+| Background | Top 55%: Bone #F4EFE8. Bottom 45%: a real photo |
 | Ink | Assure navy #0B1D37 |
-| Accent | Champagne #C9A97A, only for the italic word, the "30" and the button |
-| Headline font | Instrument Serif or Cormorant Garamond, high contrast, "on." in italic |
+| Accent | Champagne #C9A97A, only for the italic words, the "30" and the button |
+| Hero font | Instrument Serif or Cormorant Garamond, high contrast, about twice the size of the top line |
 | Body font | Inter or Instrument Sans, small, navy at 80% |
 | Bottom points | Small caps sans, letter-spaced, separated by thin dots. No icons |
 | Logo | Small Assure logo top left |
@@ -53,37 +61,30 @@
 
 ## Layout
 
-| Zone | What goes there |
+| Zone | Version A | Version B |
+|---|---|---|
+| Top (bone) | Logo top left. Small serif top line. Hero offer line below it, with "30 days" in champagne. Middle line under the hero. | Same, with the client result as the middle line. |
+| Bottom (photo) | Real behind-the-scenes still of Patrick filming at a client's business: camera on shoulder, client in frame, warm light. | Real photo of the client (the owner) at their business, from an Assure shoot. Their name and business in a small caption. |
+| Bottom edge | Navy gradient. The three points in small caps in bone, then a champagne pill button: "Book a free call." | Same. |
+
+| Remove | Images |
 |---|---|
-| Top (bone) | Logo top left. Small label "Hiring an agency is a risk." Big serif headline "So we take it *on.*" Under it, the offer line, with "30 days" set larger in champagne serif and "on us." in italic. The "What counts" line below in small sans. |
-| Bottom (photo) | Real behind-the-scenes still of Patrick filming at a client's business: camera on shoulder, client in frame, warm light. Navy gradient at the very bottom so the three points read in bone. |
-| Bottom edge | The three points in small caps, then a champagne pill button: "Book a free call." |
-
-**Remove:** the stock camera and laptop, the rising-chart graphic, the yellow highlight pill, the slanted text, the icon trio and the blue underline.
-
-**Images:** a real Assure still only. If there's no BTS photo of Patrick on a shoot yet, leave a marked gray box and ask Patrick for one. Don't use AI or stock.
+| The stock camera and laptop, the rising-chart graphic, the yellow highlight pill, the slanted text, the icon trio and the blue underline. No checkmark emojis, red "X" icons or "GUARANTEED" banners. | Real Assure stills only. If there's no photo yet, leave a marked gray box. No AI or stock. |
 
 ## Copy rules
 
-- No em dashes.
-- Keep the "What counts" line on the graphic so the offer is specific. Full terms (refund, ad spend paid to Meta) are explained on the call.
+- The hero line has to read in one second. Nothing else on the ad competes with it.
 - No numbers, charts or results that aren't real.
 
-## Competitor ads (same offer or same kind of agency)
+## Competitor statics to look at (see how they show it, then look different)
 
-All are live in the Meta Ad Library (US, Dec 2026). We checked the headlines only, so open each one to see the visual. Use them to see how the guarantee is usually shown, then make ours look different: HiFi, real footage, no bold yellow "OR YOU DON'T PAY" banners.
-
-| What it shows | Competitor | Their headline | Link |
+| Competitor | Ad | Days | Image |
 |---|---|---|---|
-| Same offer, almost word for word | Client Acquisition Experts (home services) | "Hit our agreed 90-day target, or we work free." | https://www.facebook.com/ads/library/?id=1168805498972768 |
-| Same 30-day window | BluePrint Media (remodelers) | "5 High-Ticket Remodels in 30 Days or You Don't Pay" | https://www.facebook.com/ads/library/?id=1505560321760420 |
-| Fastest window in the market | CR8 (contractors) | "Bid Appointments in 14 Days Or Money Back" | https://www.facebook.com/ads/library/?id=2290965404794708 |
-| Refund framing | AIO Marketing Solutions (contractors) | "Contractors: Get More High Paying Jobs or We Refund." | https://www.facebook.com/ads/library/?id=1466201558430319 |
-| Guarantee for practices | Elevate Marketing Solutions (chiro) | "Your Next 40 New Patients, Guaranteed" | https://www.facebook.com/ads/library/?id=1155249934089855 |
-| Guarantee for med spas | MedSpa Max | "25-30 Qualified Appointments Or You Don't Pay" | https://www.facebook.com/ads/library/?id=1169190092425462 |
-| Same objection, no guarantee | Vince Claps (law firms) | "PSA: You Don't Need Another Agency" | https://www.facebook.com/ads/library/?id=2230920024494257 |
-| Agency selling content like us | Danilo Burnett (law firms) | "Done-for-you social media for law firms" | https://www.facebook.com/ads/library/?id=1177675691624732 |
-| Agency selling content like us | JAMD Productions (spa and beauty) | "Keep Your Books Full From Social" | https://www.facebook.com/ads/library/?id=1192752349845276 |
+| Elevate Marketing Solutions | "Dr. Jet went from 95 to 250 visits a week" | 180 | https://cdn.tryatria.com/adfiles/m908238788795115_DdKDRv_HRNg.jpeg |
+| Cole Gordon | "We pack your calendar with calls or you pay nothing" | 179 | https://cdn.tryatria.com/adfiles/m1426934845860493_27s1C5zfwts.jpeg |
+| Elevate Marketing Solutions | "The first fully 7 figure doctor backed guarantee" | 121 | https://cdn.tryatria.com/adfiles/m1963829164392860_aDvVC4nQoIs.jpeg |
+| Elevate Marketing Solutions | "Marketing companies bring leads. We bring booked patients." | 97 | https://cdn.tryatria.com/adfiles/m1412185497327597_8cOPqSAakj0.jpeg |
+| Smarcomms | "14-Day Money Back Guarantee" | 185 | https://cdn.tryatria.com/adfiles/m1561987438620917_fx2cNuXrdjs.jpeg |
 
 ## Design inspo (copy the layouts, not their images)
 
@@ -92,3 +93,11 @@ All are live in the Meta Ad Library (US, Dec 2026). We checked the headlines onl
 | Serif headline, italic word, bone ground | Aesthetics by Morgan | https://www.instagram.com/p/DVHhvkrkaFN/ |
 | Clean CTA with one pill button | ONFLOW, "medspa clinic edition" | https://www.instagram.com/p/DdjBJOUE436/ |
 | Real filmed still under type | Digital Bloom Socials | https://www.instagram.com/p/DWSHaKuAQOa/ |
+
+## Guarantee terms (internal, confirmed by Patrick 2026-12-18)
+
+| Term | What it means |
+|---|---|
+| Guarantee | Real. Patrick will honor it. |
+| "A return" | Our ads convert something for the client: new clients, new buyers or new checkouts. |
+| "It's on us" | If there's no return in 30 days, the client's payments are refunded. Ad spend is paid to Meta directly. |
