@@ -85,6 +85,7 @@ Version B can't go live until we have a real client result and the client's OK. 
 | Elevate Marketing Solutions | "The first fully 7 figure doctor backed guarantee" | 121 | https://cdn.tryatria.com/adfiles/m1963829164392860_aDvVC4nQoIs.jpeg |
 | Elevate Marketing Solutions | "Marketing companies bring leads. We bring booked patients." | 97 | https://cdn.tryatria.com/adfiles/m1412185497327597_8cOPqSAakj0.jpeg |
 | Smarcomms | "14-Day Money Back Guarantee" | 185 | https://cdn.tryatria.com/adfiles/m1561987438620917_fx2cNuXrdjs.jpeg |
+| COAD (performance agency) | Case study with real photos: the team at an awards night plus the client's before and after. Closest to the HiFi version B | 219 | https://cdn.tryatria.com/adfiles/m2803407436660829_yY7YF7POLZk.jpeg |
 
 ## Design inspo (copy the layouts, not their images)
 
