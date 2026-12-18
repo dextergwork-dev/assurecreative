@@ -5,3 +5,4 @@
 - Added "no new hooks" rule. Hook variations come only from trimming or reordering words spoken in the video transcript.
 - Transcription method: stream audio from Drive with ffmpeg, transcribe with faster-whisper, list best-take timestamps.
 - Added static/collage rule: editor brief only, no designs.
+- Static/collage section rewritten as HiFi collage rules: layout system, HiFi devices, photo prep, style rules.

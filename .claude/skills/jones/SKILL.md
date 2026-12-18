@@ -62,11 +62,36 @@ How to get the audio from a large Drive video (works on multi-GB files shared "a
 - Transcribe with faster-whisper (`pip install faster-whisper`, model `small.en`, timestamps on). Load the wav with Python's wave module and pass the samples as a numpy array.
 - Off-camera director lines and "the line will be" read-outs are not takes. Use the talent's clean reads.
 
-## Static / Collage Requests
-When the deliverable is a static or collage, write the editor brief only. Do not design or render the collage.
-Brief contents: Links, Concept Fields, Specs (size, export, file names), Layout System (logo tile, headline, subline, grid, CTA, safe area), Iterations table (Version | Headline | Grid | Photos in order | Notes), Photo Prep, Style Rules, Flags.
-Open the stills to pick photos by what they actually show, and name each by file name with a short description.
-Headlines reuse the video script wording so the static and video say the same thing.
+## Static / Collage Requests (HiFi)
+When the deliverable is a static or collage, write the editor brief only. Do not design or render the collage. Every collage is HiFi: polished and branded, never lo-fi.
+
+Brief order: title, Concept Fields table (Field | Value, Angle as a "You'll..." line), Links, Specs, Layout System, Iterations, Photo Prep, Style Rules, Flags. State only what the new design should be. No notes about earlier drafts.
+
+**Specs:** 4:5 portrait, 1080 x 1350 (plus a 2160 x 2700 master). JPG or PNG, sRGB. File names Jones_<Ad>_HiFi_A / _B / _C.
+
+**Layout System (match the Jones bathroom collages):**
+| Zone | Size (of 1080 x 1350) | Content |
+|---|---|---|
+| Top-left sage block | ~63% wide x ~40% tall | White horizontal JONES CONTRACTING logo at top. Headline bold black all caps, 2 to 3 lines. "Serving Northeast Georgia" regular weight. "GET YOUR FREE QUOTE TODAY" bold black caps at the bottom of the block. |
+| Top-right photo | ~37% wide x ~40% tall | Tall supporting photo |
+| Bottom-left column | ~33% wide x ~60% tall | Two stacked photos |
+| Bottom-right hero | ~67% wide x ~60% tall | Hero photo that tells the story |
+| Gutters | 10 to 12 px white | Same width everywhere. No borders, shadows or rounded corners. |
+Type: one geometric sans (Montserrat or similar), Bold/ExtraBold for headline and CTA, Regular for subline. Text on the sage block only, except the one HiFi device.
+
+**Iterations table:** Version | Headline (from the video script) | Hero | Top-right | Bottom-left (top / bottom) | HiFi Device. Usually 3 versions.
+- Headlines: trims of lines actually spoken in that ad's video, with the source timecode. No new wording.
+- One HiFi proof device per version, in brand sage and sans. Pick from:
+  - Stage chips: small sage chips with white caps on 2 to 3 photos ("OPENING IT UP", "NEW FRAMING"). Use "BEFORE / NOW" only if a real before photo exists.
+  - Callout: one thin white line plus label on the hero pointing at the change ("WALL CAME OUT HERE").
+  - Plan tile: "OLD LAYOUT / NEW LAYOUT" line drawing, removed wall as a sage dashed line. Needs a sketch from the crew; give a photo fallback.
+- Open the stills first and pick photos by what they actually show. Name each by file name with a short description.
+
+**Photo Prep (HiFi finish):** convert RAW with camera white balance, one shared grade across all photos (bright, clean whites, natural wood), crop black edge strips, straighten verticals, lift shadows on framing shots to match finished rooms, clean small distractions without changing the work shown. Real job photos only, no stock, no AI rooms.
+
+**Style Rules:** polished and branded like the references; one device per version; no clip-art badges, arrows, stars or emojis; headline max 3 lines, no orphans; all text 60 px inside every edge; spell-check headline, subline and CTA.
+
+**Flags:** Meta Housing special ad category check (not legal advice); confirm any "since 2005" or other claim with Jones.
 
 ## Research Integration
 If research is needed first, run the brand research skills in /workspace/artifacts/skills/ (usp, brand-research, evolve-research, market-sophistication, differentiator, objections, ad-roadmap). Use the outputs to fill Desire, Avatar, Angle, and Mechanism.
