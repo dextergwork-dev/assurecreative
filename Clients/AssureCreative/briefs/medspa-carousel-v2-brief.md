@@ -84,6 +84,16 @@ Assure's open lane is **real footage of real people**. No competitor sells filmi
 - No em dashes. "Med Spa" capitalized everywhere.
 - No numbers, reviews or names that aren't real.
 
-## References
+## Inspo to open before you design
 
-Layouts to copy are in `reports/Med spa carousel HiFi inspo.md` (Aesthetics by Morgan, @medspa_socialmedia, Digital Bloom Socials, ONFLOW, The Aesthetic Vault). Copy the layouts, not their images.
+Copy the layouts, not their images.
+
+| Use it for | Reference |
+|---|---|
+| Overall premium look, "print" frames, film strip CTA | [Aesthetics by Morgan, "A week of content for Aesthetic Providers"](https://www.instagram.com/p/DVHhvkrkaFN/) |
+| Cover (slide 1) | [@medspa_socialmedia, "10 posts every Aesthetician should post before 2027"](https://www.instagram.com/p/Dg7ef6ylHud/) |
+| Phone-frame still beside copy (slides 3 and 4) | [@medspa_socialmedia, "6 trends going viral this week"](https://www.instagram.com/p/Dcn__N2j1wE/) |
+| Three phone frames in a row, photo collage (slides 5 and 6) | [Digital Bloom Socials, "How we would post for a med spa"](https://www.instagram.com/p/DWSHaKuAQOa/) |
+| Review card (slide 2) | [The Aesthetic Vault, "Posts they SKIP vs. Posts they STAY for"](https://www.instagram.com/p/DcRdPeelau6/) |
+| Clean CTA with one pill button (slide 7) | [ONFLOW, "medspa clinic edition"](https://www.instagram.com/p/DdjBJOUE436/) |
+| Optional: one photo running across all slides | [The Med Spa Social Vault, hooks carousel](https://www.instagram.com/p/DcWhmqsGx-d/) |
