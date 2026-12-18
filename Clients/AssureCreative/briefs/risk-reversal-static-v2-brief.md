@@ -5,7 +5,7 @@
 | **Ad Concept (Test Type)** | Offer test. One HiFi static that leads with a risk reversal. |
 | **Desire (LF8)** | Freedom from fear and danger (losing money on another agency); to be superior and winning. |
 | **Avatar** | Service business owners who paid an agency before and got nothing back for it. |
-| **Angle** | You won't pay for another agency that doesn't deliver. (CONFIRM) |
+| **Angle** | You won't pay for another agency that doesn't deliver. |
 | **Mechanism** | The risk reversal, backed by how Assure works: filmed in person at your business, Meta ads from the same shoot, every lead called within 5 minutes. |
 | **Awareness Level** | Product aware. They've tried agencies and believe "agencies don't work." |
 | **Why we testing it?** | "I tried an agency and it didn't work" is the biggest objection in our research. This tests answering it with an offer instead of an explanation. Guarantees are the most common claim in the market (14 competitors), so it also tests whether ours stands out when it's backed by in-person filming. |
@@ -17,14 +17,13 @@
 | **Draft reviewed** | https://next.frame.io/project/9e3b1e9b-29ec-4e69-bc55-de759f0f754d/view/c2dc1538-2c30-443b-8bf3-ef76f41c78b4 |
 | **Look** | HiFi. Editorial and premium. Same system as the Med Spa carousel so the feed looks like one brand |
 
-## Before this runs (CONFIRM with Patrick)
+## Guarantee terms (confirmed by Patrick, 2026-12-18)
 
-The site doesn't offer a guarantee today ("Honestly, it depends on your industry and offer"). Patrick needs to confirm:
-1. The guarantee is real and he'll honor it.
-2. What "a return" means (leads, booked jobs, or revenue above spend).
-3. What "we work free" covers (the package fee only; ad spend is paid to Meta directly).
-
-The terms go in the small line under the headline and on the discovery call.
+| Term | What it means |
+|---|---|
+| Guarantee | Real. Patrick will honor it. |
+| "A return" | Our ads convert something for the client: new clients, new buyers or new checkouts. |
+| "We work free" | If there's no return in 6 months, the client's payments are refunded. |
 
 ## Copy
 
@@ -32,8 +31,8 @@ The terms go in the small line under the headline and on the discovery call.
 |---|---|
 | Top (small label) | Hiring an agency is a risk. |
 | Headline (big) | So we take it *on.* |
-| Offer line (medium) | See a return in 6 months, or we work for free. |
-| Terms (tiny) | [Terms from Patrick, e.g. "Return = booked jobs worth more than your package fee. Ad spend not included."] |
+| Offer line (medium) | See a return in 6 months, or we refund every payment. |
+| Terms (tiny) | Return means new clients, buyers or checkouts from our ads. Ad spend is paid to Meta and isn't refunded. |
 | Bottom (small, 3 points) | Filmed at your business · Every lead called in 5 minutes · Results reviewed monthly |
 | CTA (button) | Book a free call |
 
@@ -67,7 +66,7 @@ The terms go in the small line under the headline and on the discovery call.
 ## Copy rules
 
 - No em dashes.
-- Don't run it until Patrick confirms the guarantee and its terms.
+- Keep the terms line on the graphic. A guarantee without terms reads as a gimmick and can get flagged by Meta.
 - No numbers, charts or results that aren't real.
 
 ## Inspo (copy the layouts, not their images)
