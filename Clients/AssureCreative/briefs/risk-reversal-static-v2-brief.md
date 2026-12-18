@@ -32,7 +32,7 @@
 | Top (small label) | Hiring an agency is a risk. |
 | Headline (big) | So we take it *on.* |
 | Offer line (medium) | New clients in 30 days, or it's *on us.* |
-| What counts (small) | That means a new client or a sale that came from our ads. |
+| What counts (small) | Booked clients and online sales from our ads both count. |
 | Bottom (small, 3 points) | Filmed at your business · Every lead called in 5 minutes · Results reviewed monthly |
 | CTA (button) | Book a free call |
 
