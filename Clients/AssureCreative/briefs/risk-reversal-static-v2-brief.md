@@ -43,11 +43,11 @@ From Atria's ad library. Days running is the best sign an ad works: advertisers 
 | Timeline line 1 (medium) | **Month 1:** We film at your business. | **Month 1:** We film at your business. |
 | Timeline line 2 (medium) | **Month 2:** Your first leads come in. | **Month 2:** Your first leads come in. |
 | Timeline line 3 (hero, biggest) | **Month 6:** A return, or it's *on us.* | **Month 6:** A return, or it's *on us.* |
-| Middle (small) | Booked clients and online sales from our ads both count. | 26 Foot & Ankle got 10 new patients in their first month. |
+| Middle (small) | Booked clients and online sales from our ads both count. | Option B1: 26 Foot & Ankle got 10 new patients in their first month. Option B2: Jones Contracting made $75K from $15K in ads. |
 | Bottom (small, 3 points) | Filmed at your business · Every lead called in 5 minutes · One business per town | Filmed at your business · Every lead called in 5 minutes · One business per town |
 | CTA (button) | Book a free call | Book a free call |
 
-Before version B goes live: confirm 26 Foot & Ankle is OK being named and shown, and get a photo of the doctor at the practice from an Assure shoot.
+Before version B goes live: confirm the client is OK being named and shown, confirm the time period for the Jones result, and get a real photo of the owner at their business from an Assure shoot (the doctor for B1, the Jones owner on a job site for B2).
 
 ## Design system (Assure HiFi system)
 
@@ -67,7 +67,7 @@ Before version B goes live: confirm 26 Foot & Ankle is OK being named and shown,
 | Zone | Version A | Version B |
 |---|---|---|
 | Top (bone) | Logo top left. Small serif top line. Below it, the three timeline lines stacked with a thin champagne rule between them. Month labels in small caps champagne. Month 1 and 2 at medium size; Month 6 is the hero, about twice as big. Middle line under the timeline. | Same, with the client result as the middle line. |
-| Bottom (photo) | Real behind-the-scenes still of Patrick filming at a client's business: camera on shoulder, client in frame, warm light. | Real photo of the 26 Foot & Ankle doctor at the practice, from an Assure shoot. Name and "26 Foot & Ankle" in a small caption. |
+| Bottom (photo) | Real behind-the-scenes still of Patrick filming at a client's business: camera on shoulder, client in frame, warm light. | Real photo of the client owner at their business, from an Assure shoot (26 Foot & Ankle doctor for B1, Jones owner on a job site for B2). Name and business in a small caption. |
 | Bottom edge | Navy gradient. The three points in small caps in bone, then a champagne pill button: "Book a free call." | Same. |
 
 | Remove | Images |
@@ -113,4 +113,5 @@ Superside (creative agency) and Wistia (video platform for marketers) both sell 
 | Month 1 | Usually onboarding, the first shoot and editing everything. Ads launch after that. |
 | Leads | Assure brings in leads within 60 days or less. That's not a promise of a return, so it's never worded as a guarantee. |
 | Client result | 26 Foot & Ankle got 10 new patients in their first month (from Patrick, via Dexter, 2026-12-18). |
+| Client result | Jones Contracting made $75K from $15K in ads, a 5x return on ad spend (from Patrick, via Dexter, 2026-12-18). Time period not confirmed. |
 | Next step | Patrick is working on getting the 6 months down. Update the hero line when he does. |

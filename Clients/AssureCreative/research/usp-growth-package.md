@@ -32,6 +32,12 @@
 
 These show who trusts Patrick (healthcare, home services, professional services). They don't show results yet. None of their ad accounts are connected to Meta Ads or Atria here, so lead and cost per lead numbers have to come from Patrick or the clients.
 
+**Client results (from Patrick, via Dexter, 2026-12-18)**
+- 26 Foot & Ankle: 10 new patients in their first month.
+- Jones Contracting: $75K in revenue from $15K in ad spend (5x return on ad spend). Time period not confirmed.
+
+Confirm both clients are OK being named in ads before using these.
+
 **Gaps**
 - No results on the site (leads, booked consults, cost per lead). One case study with numbers would back up the H1, "Social Media That Actually Brings You Customers."
 - Patrick's background is only "years behind the camera." Years in business, number of clients served or past brands would make him a stronger authority.
