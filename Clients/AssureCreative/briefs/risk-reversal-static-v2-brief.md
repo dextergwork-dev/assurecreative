@@ -8,7 +8,7 @@
 | **Angle** | You won't pay for another agency that doesn't deliver. |
 | **Mechanism** | The risk reversal, backed by how Assure works: filmed in person at your business, Meta ads from the same shoot, every lead called within 5 minutes. |
 | **Awareness Level** | Product aware. They've tried agencies and believe "agencies don't work." |
-| **Why we testing it?** | The longest-running competitor statics with this offer do two things: they make the guarantee the biggest line on the ad, and their top performer adds a real client's face and result. Elevate's "Dr. Jet went from 95 to 250 visits" static ran 180 days. Cole Gordon's plain "or you pay nothing" static ran 179 days. Version A tests the offer alone; version B tests adding a real Assure client result. |
+| **Why we testing it?** | The longest-running competitor statics with this offer do two things: they make the guarantee the biggest line on the ad, and their top performer adds a real client's face and result. Elevate's "Dr. Jet went from 95 to 250 visits" static ran 180 days. Cole Gordon's plain "or you pay nothing" static ran 179 days. Version A tests the offer alone; version B tests adding a real Assure client result. Our window (6 months) is longer than most competitors', so the "leads within 60 days" line shows owners they'll see movement early. |
 
 | | |
 |---|---|
@@ -16,6 +16,7 @@
 | **Deliverable** | Branded static, 1080 x 1350 (4:5), PNG. Two versions (A and B) |
 | **Draft reviewed** | https://next.frame.io/project/9e3b1e9b-29ec-4e69-bc55-de759f0f754d/view/c2dc1538-2c30-443b-8bf3-ef76f41c78b4 |
 | **Look** | HiFi. Editorial and premium. Same Assure colors and fonts as our other statics, so the feed looks like one brand |
+| **Note for the editor** | Patrick says take Christmas off. This can wait until after the holiday. |
 
 ## What's working for competitors (static image ads only)
 
@@ -39,7 +40,8 @@ From Atria's ad library. Days running is the best sign an ad works: advertisers 
 | Position | Version A | Version B |
 |---|---|---|
 | Top (small serif) | Hiring an agency is a risk. So we take it *on.* | Hiring an agency is a risk. So we take it *on.* |
-| Hero (biggest line) | Your first new client in 30 days, or it's *on us.* | Your first new client in 30 days, or it's *on us.* |
+| Hero (biggest line) | A return in 6 months, or it's *on us.* | A return in 6 months, or it's *on us.* |
+| Speed line (medium) | Your first leads within *60 days.* | Your first leads within *60 days.* |
 | Middle (small) | Booked clients and online sales from our ads both count. | "[Client name] got [X] new [clients / jobs / patients] in their first [Y] days." (CONFIRM: real numbers from Patrick's ad accounts, client's OK to use their name and photo) |
 | Bottom (small, 3 points) | Filmed at your business · Every lead called in 5 minutes · One business per town | Filmed at your business · Every lead called in 5 minutes · One business per town |
 | CTA (button) | Book a free call | Book a free call |
@@ -52,7 +54,7 @@ Version B can't go live until we have a real client result and the client's OK. 
 |---|---|
 | Background | Top 55%: Bone #F4EFE8. Bottom 45%: a real photo |
 | Ink | Assure navy #0B1D37 |
-| Accent | Champagne #C9A97A, only for the italic words, the "30" and the button |
+| Accent | Champagne #C9A97A, only for the italic words, "60 days" and the button |
 | Hero font | Instrument Serif or Cormorant Garamond, high contrast, about twice the size of the top line |
 | Body font | Inter or Instrument Sans, small, navy at 80% |
 | Bottom points | Small caps sans, letter-spaced, separated by thin dots. No icons |
@@ -63,7 +65,7 @@ Version B can't go live until we have a real client result and the client's OK. 
 
 | Zone | Version A | Version B |
 |---|---|---|
-| Top (bone) | Logo top left. Small serif top line. Hero offer line below it, with "30 days" in champagne. Middle line under the hero. | Same, with the client result as the middle line. |
+| Top (bone) | Logo top left. Small serif top line. Hero offer line below it. Speed line under the hero, with "60 days" in champagne italic. Middle line under that. | Same, with the client result as the middle line. |
 | Bottom (photo) | Real behind-the-scenes still of Patrick filming at a client's business: camera on shoulder, client in frame, warm light. | Real photo of the client (the owner) at their business, from an Assure shoot. Their name and business in a small caption. |
 | Bottom edge | Navy gradient. The three points in small caps in bone, then a champagne pill button: "Book a free call." | Same. |
 
@@ -104,6 +106,8 @@ Superside (creative agency) and Wistia (video platform for marketers) both sell 
 
 | Term | What it means |
 |---|---|
-| Guarantee | Real. Patrick will honor it. |
+| Guarantee | Real. Patrick will honor it. Window is 6 months (updated by Patrick, Dec 18). |
 | "A return" | Our ads convert something for the client: new clients, new buyers or new checkouts. |
-| "It's on us" | If there's no return in 30 days, the client's payments are refunded. Ad spend is paid to Meta directly. |
+| "It's on us" | If there's no return in 6 months, the client's payments are refunded. Ad spend is paid to Meta directly. |
+| Leads | Assure brings in leads within 60 days or less. That's not a promise of a return, so it's never worded as a guarantee. |
+| Next step | Patrick is working on getting the 6 months down. Update the hero line when he does. |
