@@ -5,6 +5,18 @@
 **Draft reviewed:** [Frame.io folder](https://next.frame.io/project/9e3b1e9b-29ec-4e69-bc55-de759f0f754d/f1c01091-4a3e-4c1d-af21-748146f404ef)
 **Look:** HiFi. Editorial and premium, like a magazine spread, not a SaaS template.
 
+## Concept fields
+
+| Field | Value |
+|---|---|
+| Ad Concept (Test Type) | Value carousel. 7-slide HiFi static that gives away 5 post ideas, then sells the shoot on the last slide. |
+| Desire (LF8) | To be superior, winning and keeping up with the Joneses; social approval. |
+| Avatar | Med Spa owners who know they should post but don't know what to post, or whose posts look like every other spa's. |
+| Angle | You'll know exactly what to post this month, and you won't have to film it yourself. |
+| Mechanism | One on-site shoot a month where Assure films all five post types with the spa's real team, and brings the talking points. |
+| Awareness Level | Problem aware. |
+| Why we testing it? | Tests whether giving the ideas away first gets Med Spa owners to message us for the shoot. It's also our first test of Med Spa as a niche, since Assure has no Med Spa clients yet. |
+
 ## Why v1 reads as AI
 
 - **AI-generated people.** The smiling doctor, the podcast provider, the laughing team and "Maria S." all look generated. A med spa owner spots this in a second, and it cancels our whole pitch, which is that we film real people.
