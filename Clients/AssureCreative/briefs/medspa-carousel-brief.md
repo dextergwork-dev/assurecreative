@@ -1,8 +1,7 @@
-# Editor brief v2: "5 posts your Med Spa should film this month"
+# Editor brief: "5 posts your Med Spa should film this month"
 
 **Client:** Assure Creative
 **Deliverable:** 7-slide carousel, 1080 x 1350 (4:5), PNG
-**Draft reviewed:** [Frame.io folder](https://next.frame.io/project/9e3b1e9b-29ec-4e69-bc55-de759f0f754d/f1c01091-4a3e-4c1d-af21-748146f404ef)
 **Look:** HiFi. Editorial and premium, like a magazine spread, not a SaaS template.
 
 ## Concept fields
@@ -16,13 +15,6 @@
 | Mechanism | One on-site shoot a month where Assure films all five post types with the spa's real team, and brings the talking points. |
 | Awareness Level | Problem aware. |
 | Why we testing it? | Tests whether giving the ideas away first gets Med Spa owners to message us for the shoot. It's also our first test of Med Spa as a niche, since Assure has no Med Spa clients yet. |
-
-## Why v1 reads as AI
-
-- **AI-generated people.** The smiling doctor, the podcast provider, the laughing team and "Maria S." all look generated. A med spa owner spots this in a second, and it cancels our whole pitch, which is that we film real people.
-- **Made-up proof.** "25,122 reviews" and a fake review card. Never show a review or number that isn't real.
-- **Template parts.** Yellow highlighter pills, icon bullet lists, a fake Instagram UI, blue swooshes and a big feather watermark on every slide. These are the default pieces of AI and Canva templates.
-- **Too much on each slide.** Headline, highlight, divider, sub copy, 3 to 4 icon pills and a mockup. HiFi slides have one headline, one line of copy and one image.
 
 ## What the carousel has to say (from our research)
 
@@ -44,8 +36,6 @@ Assure's open lane is **real footage of real people**. No competitor sells filmi
 | Numerals | Big serif 01 to 05, about 220 px, champagne or navy at 15% behind the headline |
 | Images | Real stills from Assure shoots in a thin cream "print" frame or a rounded phone frame. Light film grain at about 5% |
 | Logo | Small Assure logo on slides 1 and 7 only. Remove the feather watermark everywhere |
-
-**Remove:** yellow highlight pills, icon bullet lists, blue swooshes, the feather watermark, the fake Instagram UI, every AI-generated person, the fake review, the "25,122 reviews" count.
 
 **Images:** use real stills only. The portfolio has no med spa footage yet, so for now use clinic stills from client shoots that read as spa-neutral: treatment rooms, consult chairs, hands, check-in desks, team setup. No faces from other niches unless the client approved it. Ask Patrick for any med spa footage. If a slide has no real still yet, leave a marked gray box, not an AI image.
 
