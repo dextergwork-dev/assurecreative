@@ -15,7 +15,7 @@
 | **Client** | Assure Creative |
 | **Deliverable** | Branded static, 1080 x 1350 (4:5), PNG. Two versions (A and B) |
 | **Draft reviewed** | https://next.frame.io/project/9e3b1e9b-29ec-4e69-bc55-de759f0f754d/view/c2dc1538-2c30-443b-8bf3-ef76f41c78b4 |
-| **Look** | HiFi. Editorial and premium. Same system as the Med Spa carousel, so the feed looks like one brand |
+| **Look** | HiFi. Editorial and premium. Same Assure colors and fonts as our other statics, so the feed looks like one brand |
 
 ## What's working for competitors (static image ads only)
 
@@ -46,7 +46,7 @@ From Atria's ad library. Days running is the best sign an ad works: advertisers 
 
 Version B can't go live until we have a real client result and the client's OK. Don't use a placeholder number.
 
-## Design system (same as the Med Spa carousel)
+## Design system (Assure HiFi system)
 
 | Element | Spec |
 |---|---|
@@ -87,13 +87,16 @@ Version B can't go live until we have a real client result and the client's OK. 
 | Smarcomms | "14-Day Money Back Guarantee" | 185 | https://cdn.tryatria.com/adfiles/m1561987438620917_fx2cNuXrdjs.jpeg |
 | COAD (performance agency) | Case study with real photos: the team at an awards night plus the client's before and after. Closest to the HiFi version B | 219 | https://cdn.tryatria.com/adfiles/m2803407436660829_yY7YF7POLZk.jpeg |
 
-## Design inspo (copy the layouts, not their images)
+## Design inspo from agency ads (copy the layouts, not their images)
 
-| Use it for | Reference | Link |
-|---|---|---|
-| Serif headline, italic word, bone ground | Aesthetics by Morgan | https://www.instagram.com/p/DVHhvkrkaFN/ |
-| Clean CTA with one pill button | ONFLOW, "medspa clinic edition" | https://www.instagram.com/p/DdjBJOUE436/ |
-| Real filmed still under type | Digital Bloom Socials | https://www.instagram.com/p/DWSHaKuAQOa/ |
+| Use it for | Agency | Days | Image |
+|---|---|---|---|
+| Real photos plus a client result (version B) | COAD | 219 | https://cdn.tryatria.com/adfiles/m2803407436660829_yY7YF7POLZk.jpeg |
+| Real photos of a real business instead of stock | Elevate Marketing Solutions | 121 | https://cdn.tryatria.com/adfiles/m1963829164392860_aDvVC4nQoIs.jpeg |
+| Client face and one specific result | Elevate Marketing Solutions | 180 | https://cdn.tryatria.com/adfiles/m908238788795115_DdKDRv_HRNg.jpeg |
+| One clean focus, dark ground, single button | Smarcomms | 185 | https://cdn.tryatria.com/adfiles/m1561987438620917_fx2cNuXrdjs.jpeg |
+
+Take the structure from these. Keep Assure's own HiFi look (bone, navy, serif), since none of these agencies use it.
 
 ## Guarantee terms (internal, confirmed by Patrick 2026-12-18)
 
