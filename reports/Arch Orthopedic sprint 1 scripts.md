@@ -18,7 +18,7 @@ December 23, 2026. One script per concept, built from the concepts, hooks, headl
 |---|---|---|
 | Scene | "If you've been putting off a knee replacement because of the recovery stories, I get it." | Dr. Ashford sitting, the knee model on the desk |
 | Enemy | "Traditional knee replacement cuts through the main quadriceps tendon to reach the joint. That's a big part of what people dread." | He traces the tendon on the model. Super: "Traditional: tendon cut" |
-| Hero | "With the Jiffy Knee, I slide the inner thigh muscle aside instead. Nothing gets cut." | He lifts the model muscle aside. Super: "Muscle slid aside, not cut" |
+| Hero | "With the Jiffy Knee, I slide the inner thigh muscle aside instead. The muscle and tendon aren't cut." | He lifts the model muscle aside. Super: "Muscle slid aside, not cut" |
 | Benefits | "The muscle glides back into place, so you can use your quad right after surgery. And it's billed under the same codes as a standard knee replacement." | Close on the model, then a branded card: "Same codes. No extra fee." |
 | CTA | "Book a knee consult at the link below. Usually no referral needed." | End card: three offices, phone number |
 
