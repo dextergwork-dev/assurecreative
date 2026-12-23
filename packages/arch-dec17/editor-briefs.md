@@ -33,17 +33,17 @@ Full audio (WAV, 56:30) is in the same folder, if you need cleaner sound.
 - [TE2A3987](https://drive.google.com/file/d/14Kd4eYrbrLGgrUW5hRlVO2xcTUom3dGv/view)
 - [TE2A3999](https://drive.google.com/file/d/1Wrr8V6eZFdGrBsVWM51PvGQCbSQWsILl/view)
 
-## Comment cards
+### Comment cards
 Show each comment as a clean branded comment card (typed text, generic avatar, no real usernames, no fake platform screenshot). Hold it long enough to read, about 3 seconds.
 
-## Cuts (best take per comment)
+### Cuts (best take per comment)
 | # | Comment on card | His answer | Notes |
 |---|---|---|---|
 | C1 | "Not new, just a subvastus approach, been done for years. Exposure typically not as good. Patients the same at 3 to 6 months. No new breakthrough here, folks." | **Short:** TE2A3999 0:16 to 0:38 ("Well, they're right in the sense... So I would disagree.") **Long:** TE2A3987 0:17 to 0:59 | The long take adds his honest line about long-term outcomes being similar. Use it in the full video. |
 | C2 | "Who qualifies for a Jiffy Knee? I had a total knee replacement and it hurt like hell. I didn't get to 118 degrees until 5 to 6 months later." | TE2A3987 1:22 to 2:04 ("Yes, all knee replacements hurt... not in the same universe of pain...") | Best line of the batch: "not in the same universe of pain." Don't use the TE2A3999 version, which has a "weeks, I'm sorry, months" slip. |
 | C3 | "Is it true Jiffy Knee gives a faster initial recovery, but it's similar to traditional around the 3-month mark?" | TE2A3999 1:15 to 1:43 ("Yeah, I think that's true...") | TE2A3987's version cuts off mid-sentence, so use TE2A3999. |
 
-## Versions
+### Versions
 | Version | Order | Length |
 |---|---|---|
 | V1 full | Hook card "Reading the comments about Jiffy Knee" → C1 long → C2 → C3 → end card | About 2:00 |
@@ -74,7 +74,7 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 - [TE2A3989](https://drive.google.com/file/d/1wNyG6JSCF4fPcgokKlk1levR-sml21QZ/view)
 - [TE2A3994](https://drive.google.com/file/d/1aBL6haGBH6gP1Si1ks4MlYrlGSRfk5dQ/view)
 
-## Use TE2A3994 (he answers to camera)
+### Use TE2A3994 (he answers to camera)
 | # | Question card | Answer | Notes |
 |---|---|---|---|
 | Q1 | "How long does the surgery take?" | TE2A3994 1:58 to 2:04 | **Hold for approval.** He says 30 to 60 minutes. Arch's Jiffy Knee page says 30 to 45. Confirm with Arch before this goes live, or drop Q1. |
@@ -86,7 +86,7 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 **Don't use:** TE2A3994 0:00 to 1:58 (that's the Jiffy-or-traditional retake, brief 7) and 1:43 to 1:58 (producer setup).
 **Alt:** TE2A3989 has the same questions. Use it only if a TE2A3994 answer has a framing or audio problem, and don't mix the two for the same answer.
 
-## Versions
+### Versions
 | Version | Order | Length |
 |---|---|---|
 | V1 | Title card "Your top knee replacement questions, answered" → Q2 → Q3 (+UGA tag) → Q4 → Q5 → end card | About 1:45 |
@@ -113,7 +113,7 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 - [TE2A4002](https://drive.google.com/file/d/1QYcieQEx2DntN32MIPCm6IYzJ-_PHFIc/view)
 - [TE2A4003](https://drive.google.com/file/d/1sqS2uxiJSf9h8LsESnvC-3PVH5nKQRGa/view)
 
-## Edit order
+### Edit order
 | Time | Line | Source | On screen |
 |---|---|---|---|
 | 0:00 | "The majority of patients that have any apprehension about surgery... it's more the recovery... probably 90% of the patients who are putting it off. It's for those reasons." | TE2A4003 0:19 to 0:46 | Two-shot, then his close-up. Super: "90% of patients putting it off: the recovery" (his estimate, so keep "I'd say" audible) |
@@ -147,7 +147,7 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 **Clips**
 - [TE2A4003](https://drive.google.com/file/d/1sqS2uxiJSf9h8LsESnvC-3PVH5nKQRGa/view)
 
-## Edit order (timestamps from your TE2A4003 transcript)
+### Edit order (timestamps from your TE2A4003 transcript)
 | Time | Line | Source | On screen |
 |---|---|---|---|
 | 0:00 | "Jiffy Knee surgery is the same exact operation as a traditional knee replacement, except the way we access the knee joint... Same implants, same robotic technology." | TE2A4003 1:21 to 1:41 | Close-up. Super: "Same implants. Same robotic technology." |
@@ -182,7 +182,7 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 - [TE2A3993](https://drive.google.com/file/d/1JtUEv4jTB2Zg9WAAQZ4OjRDHhRFdXxC3/view)
 - [TE2A3995](https://drive.google.com/file/d/1mLzBG5W5P38j__ViZyEe-_ZKCrfR2wqX/view)
 
-## Use TE2A3995 (podcast style, the cleaner telling)
+### Use TE2A3995 (podcast style, the cleaner telling)
 | Time | Line | Source | On screen |
 |---|---|---|---|
 | 0:00 | Q: "Tell me about the timeline between Jiffy Knee and traditional." | TE2A3995 0:01 to 0:07 | Two-shot |
@@ -216,7 +216,7 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 - [TE2A3990](https://drive.google.com/file/d/19QNpT-htqS0IQL0MS6Cphel9mdf2_FeY/view)
 - [TE2A3996](https://drive.google.com/file/d/1yTaYy0QLPO3enLoFCRhtKOC5qEPMxNK6/view)
 
-## Best take per myth
+### Best take per myth
 | # | Myth card | Answer | Notes |
 |---|---|---|---|
 | M1 | "Jiffy Knee is only for younger patients" | TE2A3996 0:22 to 0:42 | Adds "overall health and whether or not you've had surgery on that knee before" |
@@ -228,7 +228,7 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 **On screen:** a big branded card with "MYTH OR FACT?" and the statement, then a "MYTH" stamp as he answers.
 **Alt:** TE2A3990 has M1, M2, M3 and M5. Use it only if a TE2A3996 take has a problem, and don't mix the two for one answer.
 
-## Versions
+### Versions
 | Version | Order | Length |
 |---|---|---|
 | V1 | M3 (strongest objection) → M2 → M4 → M5 → M1 → end card | About 2:40 |
@@ -256,7 +256,7 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 - [TE2A4002](https://drive.google.com/file/d/1QYcieQEx2DntN32MIPCm6IYzJ-_PHFIc/view)
 - [TE2A3996](https://drive.google.com/file/d/1yTaYy0QLPO3enLoFCRhtKOC5qEPMxNK6/view)
 
-## Statement order
+### Statement order
 | # | Statement card | Answer | Stamp |
 |---|---|---|---|
 | S1 | "Already had surgery on that knee using a traditional approach" | TE2A3988 0:42 to 0:51. Then add his fuller answer: TE2A4002 1:57 to 2:39 ("Is there anyone who you would still recommend a traditional? Yeah, there are a few...") | TRADITIONAL |
@@ -293,7 +293,7 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 
 **Name:** "Ranking knee arthritis treatments, S to F." Not "non-operative treatments," since Jiffy Knee is in the list.
 
-## Two sessions: never mix them
+### Two sessions: never mix them
 The rankings differ between sessions (anti-inflammatories: A in session A, B in session B; brace: B in A, "B to C" in B). Each version uses one session only.
 
 **Session B, rapid-fire (V1, recommended lead)**
