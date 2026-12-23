@@ -1,0 +1,516 @@
+{
+ "title": "Arch Orthopedic & Spine: Word Bank",
+ "intro": "Word bank for the Arch Orthopedic & Spine knee and spine mechanisms. Every phrase is 4 words or fewer. Phrases marked [confirm] need a source or Arch's approval before they go in an ad. Never say \"pain-free,\" \"painless,\" \"less pain,\" \"fewer opioids,\" a recovery time in days or weeks, \"30-minute surgery,\" \"guaranteed,\" \"cure\" or \"no surgery needed\" in ads, and never write \"you have\" plus a condition.",
+ "mechanisms": [
+  {
+   "name": "No-Cut Quad Slide",
+   "spec": "Jiffy Knee: thigh muscle and tendon slid aside, not cut",
+   "careful": "Confirm Dr. Ashford is a listed Jiffy Knee surgeon before using the name. No recovery times, no pain or opioid claims.",
+   "sections": [
+    {
+     "title": "Muscle stays uncut",
+     "phrases": [
+      "no thigh cut",
+      "muscle stays whole",
+      "tendon left alone",
+      "nothing gets cut",
+      "slides aside instead",
+      "the muscle moves aside",
+      "glides back into place",
+      "no slicing through",
+      "your quad stays intact",
+      "not cut, moved",
+      "leave the muscle be",
+      "spares the quad",
+      "muscle-sparing knee",
+      "tendon-sparing approach",
+      "under the muscle",
+      "around, not through",
+      "keeps your support",
+      "natural support stays",
+      "your muscle, untouched",
+      "the cut they skip"
+     ]
+    },
+    {
+     "title": "Why recovery feels different",
+     "careful": "no recovery times or pain promises",
+     "phrases": [
+      "the part nobody explains",
+      "why recovery hurts",
+      "the cut is why",
+      "skip the big cut",
+      "use your quad sooner",
+      "quad works right away",
+      "thigh muscle still works",
+      "engage it immediately",
+      "rehab with muscle intact",
+      {
+       "text": "PT starts sooner",
+       "confirm": true
+      },
+      {
+       "text": "walk sooner",
+       "confirm": true
+      },
+      {
+       "text": "easier first weeks",
+       "confirm": true
+      },
+      "less to heal",
+      "one less wound",
+      "not the horror story",
+      "different from traditional",
+      "not your neighbor's knee",
+      "why it's gentler",
+      "the gentler way in",
+      "fewer things to heal"
+     ]
+    },
+    {
+     "title": "Same knee, different approach",
+     "phrases": [
+      "same new knee",
+      "different way in",
+      "the approach changed",
+      "same implant goal",
+      "new route, same joint",
+      "how it's done matters",
+      "the method, not hype",
+      "a real technique",
+      "not a gimmick",
+      "not just a name",
+      "a surgeon's method",
+      "trained with its creator",
+      "Dr. Patel's technique",
+      "learned from the source",
+      "Ashford trained directly",
+      "the original method",
+      "subvastus approach",
+      "inner-side incision",
+      "angled, not straight",
+      "specialized instruments",
+      "the way in matters",
+      "same goal, gentler path"
+     ]
+    },
+    {
+     "title": "Fear of the recovery (customer wording)",
+     "phrases": [
+      "the horror stories",
+      "almost cancelled surgery",
+      "scared of recovery",
+      "weeks of pain",
+      "kicking the can",
+      "no going back",
+      "worst part's recovery",
+      "everyone's got a story",
+      "heard it's brutal",
+      "two weeks of hell",
+      "the recovery scares me",
+      "bone on bone",
+      "not ready yet",
+      "putting it off"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Same-Code Promise",
+   "spec": "billed under the same CPT codes as a standard total knee replacement, benefits checked before the visit",
+   "sections": [
+    {
+     "title": "No extra fee",
+     "phrases": [
+      "no extra fee",
+      "same billing codes",
+      "costs no more",
+      "no surcharge",
+      "not an upgrade fee",
+      "standard knee pricing",
+      "same as traditional",
+      "gentler, not pricier",
+      "no premium price",
+      "billed like standard",
+      "no hidden extras",
+      "no add-on charge",
+      "same insurance codes",
+      "covered like standard",
+      {
+       "text": "Medicare accepted",
+       "confirm": true
+      },
+      {
+       "text": "major plans accepted",
+       "confirm": true
+      },
+      "no price penalty",
+      "gentler, same cost",
+      "pay standard, get gentler",
+      "no luxury tax",
+      "same claim, same codes"
+     ]
+    },
+    {
+     "title": "Know before you go",
+     "phrases": [
+      "benefits checked first",
+      "know your copay",
+      "no billing surprises",
+      "we check coverage",
+      "coverage confirmed upfront",
+      "copay before visit",
+      "deductible, explained",
+      "clear costs upfront",
+      "we call insurance",
+      "no guessing costs",
+      "usually no referral",
+      "book without referral",
+      "call before you come",
+      "costs, no surprises",
+      "coverage, handled",
+      "we do the calling",
+      "insurance, sorted first",
+      "straight answers on cost",
+      "most plans welcome",
+      "know what you'll owe"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Worn-Part Swap",
+   "spec": "robotic partial knee replacement resurfaces only the damaged compartment",
+   "careful": "Candidacy depends on the knee. Always pair with 'if you're a candidate.'",
+   "sections": [
+    {
+     "title": "Only the worn part",
+     "phrases": [
+      "only the worn part",
+      "just the bad side",
+      "not the whole knee",
+      "partial, not total",
+      "one compartment only",
+      "replace what's worn",
+      "keep what works",
+      "healthy parts stay",
+      "your own knee, mostly",
+      "smaller fix",
+      "fix one side",
+      "the inside only",
+      "targeted replacement",
+      "not all or nothing",
+      "part, not whole",
+      "resurface the damage",
+      "leave healthy bone",
+      "the worn spot only",
+      "keep your good parts",
+      "fix the worn spot"
+     ]
+    },
+    {
+     "title": "Breaks the all-or-nothing belief",
+     "phrases": [
+      "not a whole knee",
+      "there's a middle option",
+      "between shots and surgery",
+      "not just two choices",
+      "a smaller step",
+      "when shots stop working",
+      "before a total knee",
+      "options you didn't know",
+      "ask about partial",
+      "you may qualify",
+      "if you're a candidate",
+      "the option nobody mentioned",
+      "not your only choice",
+      "maybe just partial",
+      "a smaller surgery",
+      "the in-between fix",
+      "one part, not all",
+      "ask what fits",
+      "options beyond shots",
+      "more than two options"
+     ]
+    },
+    {
+     "title": "Shots stopped working (customer wording)",
+     "phrases": [
+      "shots stopped helping",
+      "did all the shots",
+      "gel shots wore off",
+      "still hurt after",
+      "cortisone barely lasted",
+      "living off shots",
+      "PT plateaued",
+      "tried everything else",
+      "nothing lasts anymore"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Robot-Guided, Surgeon-Driven",
+   "spec": "3D plan of your knee; a robotic arm helps the surgeon prepare bone and place the implant as planned",
+   "careful": "The robot never operates on its own. No 'more precise' or 'better outcomes' claims; the page says both methods work well.",
+   "sections": [
+    {
+     "title": "Planned on your knee",
+     "phrases": [
+      "planned in 3D",
+      "your knee, mapped",
+      "a 3D model first",
+      "built for your knee",
+      "planned before surgery",
+      "your shape, your plan",
+      "mapped before day one",
+      "custom surgical plan",
+      "see the plan first",
+      "fits your anatomy",
+      {
+       "text": "placed as planned",
+       "confirm": true
+      },
+      "not one-size-fits-all",
+      "knee mapped first",
+      "3D before day one",
+      "a plan, not guesswork",
+      "fit planned ahead",
+      "your knee in 3D",
+      "model before surgery",
+      "shaped to your joint",
+      {
+       "text": "planned to the millimeter",
+       "confirm": true
+      }
+     ]
+    },
+    {
+     "title": "Your surgeon is in charge",
+     "phrases": [
+      "surgeon does surgery",
+      "robot doesn't operate",
+      "arm follows his plan",
+      "Dr. Ashford operates",
+      "tech assists, he decides",
+      "a tool, not autopilot",
+      "human hands, robot help",
+      "guided, not automated",
+      "he stays in control",
+      "the arm helps",
+      "your surgeon, plus tech",
+      "no robot surgeon",
+      "the arm assists",
+      "his hands, his call",
+      "robot-guided, surgeon-driven",
+      "tech in support",
+      "not machine-run",
+      "he does the work",
+      "help, not replacement",
+      "guided by Dr. Ashford"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Source-First Spine Plan",
+   "spec": "exam, imaging and diagnostic injections before surgery is discussed; non-surgical care first when it fits",
+   "careful": "Never promise avoiding surgery. Say 'surgery only if it fits.'",
+   "sections": [
+    {
+     "title": "Find the source first",
+     "phrases": [
+      "find the source",
+      "where pain starts",
+      "source before surgery",
+      "answers before options",
+      "diagnose, then decide",
+      "what's really causing it",
+      "pinpoint the pain",
+      "not a guess",
+      "test, don't guess",
+      "shots that confirm",
+      "confirm the source",
+      "mapping your pain",
+      "imaging plus exam",
+      "a real diagnosis",
+      "the why first",
+      "where it's coming from",
+      "the real culprit",
+      "trace the pain",
+      "answers first",
+      "know before treating"
+     ]
+    },
+    {
+     "title": "Surgery last",
+     "phrases": [
+      "surgery last",
+      "everything else first",
+      "surgery only if needed",
+      "non-surgical first",
+      "PT before surgery",
+      "shots before surgery",
+      "no rush to operate",
+      "only if it fits",
+      "a surgeon who waits",
+      "rather not operate",
+      "options before surgery",
+      "start small",
+      "the least invasive first",
+      "surgery isn't step one",
+      "step by step",
+      "surgery stays last",
+      "try the simple first",
+      "a slower yes",
+      "no surgery rush",
+      "small steps first"
+     ]
+    },
+    {
+     "title": "Not pushed (customer wording)",
+     "phrases": [
+      "no pressure",
+      "wasn't pushed",
+      "didn't push surgery",
+      "options explained",
+      "without surgery if possible",
+      "no hurry to decide",
+      "informed decision",
+      "other options first",
+      "didn't upsell",
+      "talked me through",
+      "let me decide"
+     ]
+    },
+    {
+     "title": "Fear of spine surgery (customer wording)",
+     "phrases": [
+      "avoid surgery",
+      "last resort",
+      "scared of surgery",
+      "everyone gets jittery",
+      "back surgery fails",
+      "spine problems are scary",
+      "terrified of surgery",
+      "not ready for surgery"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Show-Me Visit",
+   "spec": "your provider walks you through your own X-rays with a spine or knee model",
+   "careful": "Comes from patient reviews. Confirm it's standard practice before calling it 'every visit.'",
+   "sections": [
+    {
+     "title": "See your own spine",
+     "phrases": [
+      "your X-rays, explained",
+      "see your spine",
+      "a model in hand",
+      "here's the problem",
+      "point to the spot",
+      "see what's pressing",
+      "your images, walked through",
+      "show, then tell",
+      "picture of the problem",
+      "x-ray walkthrough",
+      "see it yourself",
+      "on the model",
+      "this is your knee",
+      "look at this",
+      "your scan, your story",
+      "we'll show you",
+      "the spot that hurts",
+      "walk through it",
+      "model and X-ray",
+      "seeing is understanding"
+     ]
+    },
+    {
+     "title": "Leave understanding",
+     "phrases": [
+      "finally makes sense",
+      "you'll get it",
+      "plain English",
+      "no medical jargon",
+      "know what's wrong",
+      "know your options",
+      "a clear plan",
+      "leave with answers",
+      "no more guessing",
+      "understand your body",
+      "questions answered",
+      "explained at your level",
+      "you'll understand it",
+      "no confusion",
+      "clear next steps",
+      "what happens next",
+      "you leave knowing",
+      "straight answers",
+      "the plan, explained",
+      "finally, an explanation"
+     ]
+    },
+    {
+     "title": "Listened to (customer wording)",
+     "phrases": [
+      "she listens",
+      "felt heard",
+      "really listens",
+      "never rushed",
+      "took his time",
+      "answered every question",
+      "explained everything",
+      "not a number",
+      "not a dollar sign",
+      "finally cared for",
+      "easy to talk to",
+      "didn't feel dismissed",
+      "sat down with me"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Motion-Saving Disc",
+   "spec": "artificial disc replacement designed to preserve spinal motion",
+   "careful": "For suitable patients only. Don't say fusion is bad.",
+   "sections": [
+    {
+     "title": "Keeps you moving",
+     "phrases": [
+      "keeps the motion",
+      "moves like a disc",
+      "bend still works",
+      "designed to move",
+      "motion preserved",
+      "not locked in place",
+      "flexibility kept",
+      "a moving part",
+      "still turns, still bends",
+      "neck still turns",
+      "back still bends",
+      "keeps you flexible",
+      "movement stays",
+      "motion, not fusion"
+     ]
+    },
+    {
+     "title": "An option besides fusion",
+     "phrases": [
+      "besides fusion",
+      "not only fusion",
+      "another option",
+      "ask about disc replacement",
+      "if you qualify",
+      "a different fix",
+      "before you fuse",
+      "fusion isn't everything"
+     ]
+    }
+   ]
+  }
+ ]
+}
