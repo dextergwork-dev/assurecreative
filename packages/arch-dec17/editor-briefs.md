@@ -96,7 +96,7 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 
 ---
 
-## 3. Why I added Jiffy Knee
+## 3. Interview: why take on Jiffy Knee?
 
 | Field | Value |
 |---|---|
@@ -128,11 +128,13 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 **Don't use:** TE2A4001 0:00 to 0:52 and 1:43 to 2:02 (producer and chair adjustment); TE2A4002 1:57 to 2:39 (goes to brief 7).
 **Cut-down:** TE2A4003 fear (0:19 to 0:46) → TE2A4002 0:20 to 1:01 → end card, about 1:15.
 
+**Follow-ups that weren't asked on camera:** "What stood out about moving the tendon and muscle aside?" is answered in TE2A4003 1:58 to 2:21. "What's been different in the first couple of weeks?" is answered in TE2A3987 1:22 to 2:04 ("not in the same universe of pain"). Use them as Q cards with those answers, so the interview covers all four planned follow-ups.
+
 **Hook super ideas: "Why I stopped doing knee replacements the old way" (only if Arch confirms he does Jiffy for most patients) or "What my patients were afraid of"**
 
 ---
 
-## 4. What is Jiffy Knee surgery? (how it works)
+## 4. Podcast style ad + how-it-works explainer
 
 | Field | Value |
 |---|---|
@@ -158,6 +160,8 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 | 1:00 | End card | 2:44 to 2:52 | |
 
 **Optional opener:** start with the fear clip (TE2A4003 0:19 to 0:46) for a longer version.
+
+**Podcast style ad (V1, about 50 seconds):** text card hook "The scary part isn't the surgery. It's the first couple of weeks." (the interviewer's spoken hook at 0:10 to 0:17 is garbled, so use the card) → his answer 0:19 to 0:46 → 1:21 to 1:41 ("same exact operation... same robotic technology") → 1:58 to 2:21 ("we elevate it up gently... much easier, faster recovery") → end card 2:44 to 2:52. The planned script's "a lot of people go home the same day and need little to no narcotics" was never said by him, so it stays out.
 **Don't use:** 0:48 to 1:21 (producer setup). It includes "a lot of people go home the same day and need little to no narcotics," which is the producer's line, not his.
 **Animation needs:** a simple knee diagram in Arch colors. Keep it accurate: the skin incision still exists, so never show "no incision."
 **Before launch:** confirm Dr. Ashford is a listed Jiffy Knee surgeon before the name runs as a headline.
@@ -166,7 +170,7 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 
 ---
 
-## 5. Recovery timeline: traditional vs Jiffy Knee
+## 5. Timeline: traditional vs Jiffy Knee (planned as the whiteboard draw)
 
 | Field | Value |
 |---|---|
@@ -190,7 +194,7 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 | 1:21 | Jiffy: "With the Jiffy Knee, that timeline is the same, but it's just compressed..." through "...it's really that first few months where there's a major difference." | 1:22 to 2:48 | Right column builds: 48 hrs / 2 wks / 2 to 3 wks / 2 to 3 mo / 3 to 6 mo. Results super throughout. |
 | 2:47 | End card | TE2A4003 2:44 to 2:52 | |
 
-**Timeline graphic:** two columns, "Traditional" and "Jiffy Knee," in Arch colors. Each milestone appears as he says it, using only the numbers he says in TE2A3995. Never combine numbers from TE2A3993, which differ slightly.
+**Timeline graphic:** two columns, "Traditional" and "Jiffy Knee," in Arch colors. There's no whiteboard drawing in the footage, so build this as an animated graphic, traditional on top and Jiffy Knee below, as planned. Leave off the plan's "same-day home" and "narcotics" points, since he didn't say them. Each milestone appears as he says it, using only the numbers he says in TE2A3995. Never combine numbers from TE2A3993, which differ slightly.
 **Don't use:** TE2A3995 2:48 to 3:02 (setup for myths).
 **Alt:** TE2A3993 0:04 to 2:18 is a full alternate telling. Use it as a whole, never mixed in.
 **Alternate CTA:** TE2A3993 3:07 to 3:41, "If you've been putting off knee replacement because of the first few weeks... click the link below to see if the muscle-sparing approach done right here in Athens is right for you." It fits this video better than the standard end card. Test both.
@@ -226,19 +230,23 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 | M5 | "You won't need physical therapy" | TE2A3996 5:11 to 5:45 | The squeak-free retake. Don't use 4:25 to 5:11. |
 
 **On screen:** a big branded card with "MYTH OR FACT?" and the statement, then a "MYTH" stamp as he answers.
+**M6 (client add), "Jiffy Knee is the painless option":** MYTH. Use TE2A3994 0:28 to 0:50 ("the Jiffy Knee isn't the painless solution, but it's a lot less pain and a quicker recovery than the traditional"). It wasn't asked as a myth card, so show the card, then cut to this answer.
+
+**Stamp every card MYTH.** The plan lists "riskier" and "implant lasts longer" as facts, but he answered myth to both. The edit follows his answers.
+
 **Alt:** TE2A3990 has M1, M2, M3 and M5. Use it only if a TE2A3996 take has a problem, and don't mix the two for one answer.
 
 ### Versions
 | Version | Order | Length |
 |---|---|---|
-| V1 | M3 (strongest objection) → M2 → M4 → M5 → M1 → end card | About 2:40 |
+| V1 | M3 (strongest objection) → M6 → M2 → M4 → M5 → M1 → end card | About 2:40 |
 | V2 | M3 alone → end card | About 0:55 |
 
 **Hook super ideas: "Is Jiffy Knee just marketing?" or "3 Jiffy Knee myths, answered by a surgeon"**
 
 ---
 
-## 7. Jiffy or traditional? (who's a fit)
+## 7. This or that? Jiffy Knee or traditional
 
 | Field | Value |
 |---|---|
@@ -267,14 +275,14 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 | S6 (optional) | "Jiffy Knee is only for younger patients" | TE2A3996 0:22 to 0:42 | NOT ABOUT AGE |
 
 **On screen:** a branded statement card, his answer, then a stamp. Super on S3 and S5: "Not painless. Less pain and a quicker recovery, in Dr. Ashford's experience."
-**Don't use:** TE2A3988 0:00 to 0:42 (setup and a flubbed first read). TE2A3994's S2 to S5 replace TE2A3988's (1:43 to 3:05). Pick one set, don't mix.
+**Don't use:** TE2A3988 0:00 to 0:42 (setup and a flubbed first read). TE2A3994's S2 to S5 replace TE2A3988's (1:43 to 3:05). Pick one set, don't mix. **Deformity:** the plan said "bow-leg or knock-knee → traditional," but he said it "really depends" and isn't a deciding factor. Stamp it IT DEPENDS.
 **Closing super before the end card:** "Only a visit can tell. Book to see if Jiffy Knee is right for you." 
 
 **Hook super ideas: "Jiffy Knee or traditional? Let's find out" or "Who's a fit for Jiffy Knee?"**
 
 ---
 
-## 8. Ranking knee arthritis treatments, S to F (tier list)
+## 8. Ranking ways to manage knee pain (orthopedic surgeon reacts)
 
 | Field | Value |
 |---|---|
@@ -291,7 +299,7 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 - [TE2A3997](https://drive.google.com/file/d/1m2TvGhD0-9pAO4ZPQQrbRdS87xisSjWA/view)
 - [TE2A3998](https://drive.google.com/file/d/1-sYWszCPU3fTeT7DHgSXRwGO1bNniWsd/view)
 
-**Name:** "Ranking knee arthritis treatments, S to F." Not "non-operative treatments," since Jiffy Knee is in the list.
+**Name:** "Ranking ways to manage knee pain (orthopedic surgeon reacts)." Not "non-operative treatments," since Jiffy Knee is in the list. The client's wives' tale items (like red clay) weren't filmed. Save them for the next shoot.
 
 ### Two sessions: never mix them
 The rankings differ between sessions (anti-inflammatories: A in session A, B in session B; brace: B in A, "B to C" in B). Each version uses one session only.
@@ -334,4 +342,4 @@ Intro line: TE2A3997 1:07 to 1:16 (interviewer: "let's rank the following treatm
 - [TE2A3991](https://drive.google.com/file/d/1Fbbn58lX30gZHMcmbkv06375Xj8sBnaH/view): tier-list setup, producer only
 
 ## Not filmed (for the next shoot)
-Honest downsides, how to prepare your body and home, the patient testimonial, the surgery day walkthrough, and the carousel.
+Pros and cons, how to get ready, surgery day and 5 questions to ask your surgeon are briefed as statics and carousels in the separate statics and carousels doc. The patient testimonial needs the next shoot.
