@@ -80,7 +80,7 @@ Avatar: Dismissed. Motivator: scans normal, pain real. Media: video.
 | Hook | Text overlay | Spoken line | First 3 seconds | Vibe | Tag | Why it fits (grounded in) |
 |---|---|---|---|---|---|---|
 | Trigger event · dismissed patients | YOUR MRI CAME BACK NORMAL. YOU STILL HURT. | Charli: "Your MRI came back normal. You still hurt. That's where we start." | Charli holding a printed MRI report, looking up | Steady, kind | Untapped opportunity | Names the exact moment of being dismissed. Grounded in the Arch review: "she didn't just stop at the fact that my MRI came back normal." |
-| POV emotional relatability · dismissed patients | "THEY SAID IT WAS WEAR AND TEAR" | Charli: "If you were told it's just wear and tear, and you're still hurting." | Branded quote card, then Charli | Empathetic | Safe bet | Echoes a real phrase: "they called it wear and tear" (Reddit). |
+| POV emotional relatability · dismissed patients | "THEY SAID IT WAS WEAR AND TEAR" | Charli: "If you were told it's just wear and tear, and you're still hurting." | Branded quote card, then Charli | Empathetic | Safe bet | Echoes a Reddit poster whose doctors "called it 'wear and tear'." |
 | Scam trust flip · dismissed patients | "NORMAL" DOESN'T MEAN NOTHING'S WRONG | Charli: "A normal scan doesn't mean we stop looking." | Charli at a lightboard | Firm | Untapped opportunity | Reframes "normal" without promising a diagnosis. Charli needs to approve the line. |
 
 ## Concept 9: Option besides fusion
