@@ -85,7 +85,7 @@ CONCEPT 4: The gentler knee doesn't cost more (high confidence)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 PERSONA: Dreading the recovery, now close to deciding
-MOTIVATOR: "Is the gentler option going to cost me more?"
+MOTIVATOR: Worry the gentler option costs more (our wording)
 OFFER: Free benefits check before your consult
 AWARENESS: Most aware
 VOICE: Brand
@@ -157,7 +157,7 @@ CONCEPT 7: The robot doesn't operate on you (medium confidence)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 PERSONA: Out of options, and uneasy about "robot surgery"
-MOTIVATOR: "I don't want a machine doing my surgery."
+MOTIVATOR: Unease about a machine doing the surgery (our wording)
 OFFER: Book a robotic knee consult
 AWARENESS: Product aware
 VOICE: Expert (Dr. Ashford)
@@ -175,7 +175,7 @@ HOOK DIRECTION:
 SCRIPT FRAMEWORK: Objection-first, with because ("because the arm only follows the plan I build")
 
 WHY THIS CONCEPT: Athens Orthopedic offers robotic knees but never answers this fear, and Arch's FAQ already states it.
-NOTE: The motivator is our guess, not a verbatim quote. Test small.
+NOTE: The motivator is our guess, so test small.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CONCEPT 8: Your MRI was normal. You still hurt. (exploration)
@@ -207,7 +207,7 @@ CONCEPT 9: Option besides fusion (exploration)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 PERSONA: Scared of spine surgery, already told fusion is the answer
-MOTIVATOR: "Once they start, there's no going back."
+MOTIVATOR: Fear of losing motion for good (our wording)
 OFFER: Book a second look with Dr. Callaway or Dr. Murphy
 AWARENESS: Solution aware
 VOICE: Expert (Dr. Murphy, new to Arch this month)
@@ -225,7 +225,7 @@ HOOK DIRECTION:
 SCRIPT FRAMEWORK: Comparison (solution vs solution)
 
 WHY THIS CONCEPT: No local ad mentions disc replacement, and Dr. Murphy's arrival is real news.
-NOTE: The motivator is paraphrased from the knee research. Spine has no verbatim yet.
+NOTE: The motivator is our wording, echoing the knee quote "Once I do it there's no going back." Spine has no verbatim yet.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CONCEPT 10: Patients drive hours for him (wild card)
