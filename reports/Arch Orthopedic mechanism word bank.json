@@ -136,10 +136,7 @@
       "no add-on charge",
       "same insurance codes",
       "covered like standard",
-      {
-       "text": "Medicare accepted",
-       "confirm": true
-      },
+      "billed as standard",
       {
        "text": "major plans accepted",
        "confirm": true

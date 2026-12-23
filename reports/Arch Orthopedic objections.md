@@ -1,4 +1,7 @@
 # Arch Orthopedic & Spine: Objections
+
+> **Scope update (Patrick's rules, Dec 23):** Arch content is Jiffy Knee only, with Dr. Ashford the only person on camera. Spine, robotic or partial knee, other providers and patient-on-camera ideas below are out of scope unless Patrick reopens them. Ad hooks mention Athens, GA. Say "minimally traumatic," never "minimally invasive." No "proven," no studies, no Medicare angle.
+
 December 23, 2026. Covers the two lead angles. Read with the evolve research and awareness files.
 
 **Sophistication stage for both: 3 to 4.** The market read found every local competitor making the same claims, with some naming a mechanism. So the core objection is "How is yours different?", and the answer is a new mechanism plus authority that shows past fears weren't the buyer's fault.
@@ -19,7 +22,7 @@ December 23, 2026. Covers the two lead angles. Read with the evolve research and
 | 4 | "Steroid injections were not particularly helpful. My knee still hurt." | [Reddit](https://www.reddit.com/r/Kneereplacement/comments/1pwxvxo/comment/o3171w9/) | Product market | Reassigning | "Shots can calm the pain. They can't replace cartilage that's worn away." | Worn cartilage was the problem, not you or the shots you tried |
 | 5 | "Once I do it there's no going back." | [Reddit](https://www.reddit.com/r/Kneereplacement/comments/1pwxvxo/comment/om6yrbf/) | Avatar | Reversal | "Not sure you're ready? Good. We start with everything short of surgery, and only talk replacement when those stop helping." (Arch tries less invasive treatments first, per its robotic knee page) | |
 | 6 | "Promising you recovery time of 2-3 weeks is close to malpractice." | [Reddit](https://www.reddit.com/r/Kneereplacement/comments/1td3rip/comment/oluj1y5/) | Claim | Because | "We won't promise you a number of weeks, because walking timelines vary by patient. Dr. Ashford will tell you what to expect for your knee." | |
-| 7 | "Can not recommend this office due to billing limitations of which company's they accept." | Arch Google review, 1 star | Product market | Facts | "Billed under the same procedure codes as a standard knee replacement. Accepted by major private plans and Medicare. We check your benefits before your visit." | |
+| 7 | "Can not recommend this office due to billing limitations of which company's they accept." | Arch Google review, 1 star | Product market | Facts | "Billed under the same procedure codes as a standard knee replacement. We check your benefits before your visit." | |
 | 8 | "My appointment was to see the doctor" | Arch Google review, 4 stars | Claim | Facts | "Your surgery is done by Dr. Ashford." Then introduce Jesse and Charli by name and role. [need: Arch's visit flow, so we can say who you see first and when you meet Dr. Ashford] | |
 | 9 | "told too young to get knee replacement" | [Reddit](https://www.reddit.com/r/KneeInjuries/comments/mr063o/39f_told_too_young_to_get_knee_replacement_advice/) | Avatar | Reversal | "Told you're too young? Ask a surgeon who's spent his career getting athletes moving." [need: Dr. Ashford's view on patients in their 40s] | |
 
@@ -61,7 +64,7 @@ December 23, 2026. Covers the two lead angles. Read with the evolve research and
 ---
 
 ## Gaps
-- **Dr. Ashford's Jiffy Knee case count** and **certified surgeon listing**
+- **Certified Jiffy Knee surgeon listing.** Per Patrick, lean on his thousands of traditional replacements, not his Jiffy Knee count.
 - **Arch's visit flow:** who you see first, and when you meet the surgeon
 - **Dr. Ashford's view on patients in their 40s**
 - **A typical out-of-pocket range**, if Arch will share one

@@ -7,7 +7,8 @@ Video briefs are in the separate editor briefs doc. This doc covers the plan ite
 - **Stills:** frame grabs of Dr. Ashford from the Dec 17 clips (best: TE2A4003 close-ups, TE2A3995 two-shot). No stock doctors, no surgery or blood images, no identifiable patients.
 - **Size:** 4:5, 1080 x 1350, plus a 2160 x 2700 master. Carousels run 5 to 8 slides.
 - **Claims:** anything marked **sign-off** needs Dr. Ashford's OK before it runs. Recovery lines carry "Individual results vary."
-- **Location:** Arch has no office inside Athens. Say "the Athens area" or "Watkinsville, near Athens," not "in Athens."
+- **Location:** per Patrick, put "Athens, GA" in every ad hook and headline. Keep the end card accurate: Watkinsville, Loganville, Greensboro (Lake Oconee).
+- **Patrick's rules:** Jiffy Knee only, Dr. Ashford only. Say "minimally traumatic," never "minimally invasive." Never say "proven" or cite studies. Skip any Medicare angle. "A lot of our patients," "days, not months," "recovery as little as a couple of days" and "first in Athens" need Dr. Ashford's sign-off.
 - **One media type per batch.** These run as their own static batch, not mixed with the videos.
 
 ---
@@ -24,11 +25,11 @@ Video briefs are in the separate editor briefs doc. This doc covers the plan ite
 | Awareness Level | Product aware |
 | Why we testing it? | Static version of the lead mechanism, to test against the video |
 
-**Headline (on image):** "Most knee replacements cut *this* muscle"
+**Headline (on image):** "Athens, GA: most knee replacements cut *this* muscle"
 
 **Visual:** a simple knee diagram, quad tendon highlighted, with a Dr. Ashford still in a phone frame
 
-**Primary text (client's, with the location fixed):** "Traditional knee replacement cuts through the muscle and tendon. Jiffy Knee, now in the Athens area, moves the muscle aside instead. That way, early recovery is usually less painful."
+**Primary text (client's):** "Traditional knee replacement cuts through the muscle and tendon. Jiffy Knee, now in Athens, GA, moves the muscle aside instead. That way, early recovery is usually less painful."
 
 **Small print:** "In Dr. Ashford's experience. Individual results vary."
 

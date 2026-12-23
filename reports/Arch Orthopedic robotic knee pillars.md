@@ -1,5 +1,7 @@
 # Arch Orthopedic & Spine: Robotic Knee Pillars
 
+> **Scope update (Patrick's rules, Dec 23):** Arch content is Jiffy Knee only, with Dr. Ashford the only person on camera. Spine, robotic or partial knee, other providers and patient-on-camera ideas below are out of scope unless Patrick reopens them. Ad hooks mention Athens, GA. Say "minimally traumatic," never "minimally invasive." No "proven," no studies, no Medicare angle.
+
 **Product:** Robotic knee replacement at Arch Orthopedic & Spine ([page](https://archorthospine.com/robotic-knee-replacement-in-athens-ga/)), pulled 2026-12-22
 
 **Main pain point:** Your arthritic knee still hurts after PT, pills and shots, and you're nervous a new knee won't feel like yours.

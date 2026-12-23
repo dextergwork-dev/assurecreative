@@ -1,4 +1,7 @@
 # Arch Orthopedic & Spine: Creative Research & Motivator Report
+
+> **Scope update (Patrick's rules, Dec 23):** Arch content is Jiffy Knee only, with Dr. Ashford the only person on camera. Spine, robotic or partial knee, other providers and patient-on-camera ideas below are out of scope unless Patrick reopens them. Ad hooks mention Athens, GA. Say "minimally traumatic," never "minimally invasive." No "proven," no studies, no Medicare angle.
+
 ## Prepared by Assure Creative | December 22, 2026
 
 **The short version:** Patients praise Arch most for listening, explaining and not pushing surgery. People facing knee surgery fear the recovery, and many who had it wish they'd gone sooner. Lead with "You'll get your options before anyone talks you into surgery," then test the muscle-sparing knee.
@@ -217,7 +220,7 @@ A five-ad version of the 7/2/1 split: three from the strongest themes, one timel
 **Ad copy limits**
 - Don't promise pain relief, a recovery time, or avoiding surgery.
 - Don't write as if we know the viewer has a condition. Meta can reject that.
-- Say "Watkinsville" or "Athens area," since there's no office inside Athens.
+- Put "Athens, GA" in ad hooks (Patrick's rule). Keep office locations accurate on end cards: Watkinsville, Loganville, Greensboro.
 
 ---
 
@@ -225,6 +228,6 @@ A five-ad version of the 7/2/1 split: three from the strongest themes, one timel
 1. One or two Jiffy Knee patients willing to be filmed
 2. A spine patient who got better without surgery
 3. Ad account access, to see what has already worked
-4. Dr. Ashford's Jiffy Knee case count
+4. Patrick's confirmed count of Dr. Ashford's traditional knee replacements (his rule: lean on "thousands," not the Jiffy Knee count)
 
 **What this is based on:** 100 Google reviews of Arch (Watkinsville and Loganville), Arch's testimonials page, 60 Google reviews of nearby practices, and 23 Reddit threads with 270 comments. We read shortened versions of longer Reddit comments. Competitor reviews were pulled lowest-rated first, so they show common complaints, not overall quality. Total Joint Specialists had only one review in the set. No Greensboro reviews came up.

@@ -1,4 +1,7 @@
 # Arch Orthopedic & Spine: Market Sophistication
+
+> **Scope update (Patrick's rules, Dec 23):** Arch content is Jiffy Knee only, with Dr. Ashford the only person on camera. Spine, robotic or partial knee, other providers and patient-on-camera ideas below are out of scope unless Patrick reopens them. Ad hooks mention Athens, GA. Say "minimally traumatic," never "minimally invasive." No "proven," no studies, no Medicare angle.
+
 December 22, 2026. Read with the research report, word bank and pillars in this folder.
 
 **Brand / product:** Arch Orthopedic & Spine, with Jiffy Knee, robotic knee and spine care, in Watkinsville, Loganville and Greensboro (Lake Oconee), GA

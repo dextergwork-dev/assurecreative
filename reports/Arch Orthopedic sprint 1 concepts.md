@@ -1,4 +1,7 @@
 # Arch Orthopedic & Spine: Sprint 1 Concepts (10)
+
+> **Scope update (Patrick's rules, Dec 23):** Arch content is Jiffy Knee only, with Dr. Ashford the only person on camera. Spine, robotic or partial knee, other providers and patient-on-camera ideas below are out of scope unless Patrick reopens them. Ad hooks mention Athens, GA. Say "minimally traumatic," never "minimally invasive." No "proven," no studies, no Medicare angle.
+
 December 23, 2026. First sprint with no performance data, so the mix is 4 high-confidence, 3 medium, 2 exploration and 1 wild card. Built from the evolve research, 4-layer map, awareness and objections files in this folder.
 
 **Production note:** per your memory note, Assure ads stay polished and branded, never lo-fi. "Customer" voice here means a real Arch patient telling their story, shot polished on a film day. It doesn't mean selfie video.

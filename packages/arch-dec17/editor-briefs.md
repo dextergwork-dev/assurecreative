@@ -13,6 +13,7 @@ Full audio (WAV, 56:30) is in the same folder, if you need cleaner sound.
 - **End card (all videos):** TE2A4003 2:44 to 2:52, "I'm Dr. William Ashford in Athens, Georgia. If you've been told you need a knee replacement, click the link below to find out if Jiffy Knee is going to be right for you." Then a branded card: "Watkinsville · Loganville · Greensboro (Lake Oconee) · 706-389-8941"
 - **Specs:** 9:16 (1080 x 1920) master, plus a 4:5 (1080 x 1350) crop. Safe zones clear of the UI. Music: light, warm, low under voice.
 - **Timestamps** are source timecode from the Dec 17 transcripts. Allow plus or minus 2 seconds.
+- **Patrick's rules for every ad:** put "Athens, GA" in the hook super. Cut a 45-second version of every ad as well as the lengths listed. Jiffy Knee only, Dr. Ashford only on camera. Say "minimally traumatic," never "minimally invasive." Never say "proven" or cite studies. Skip any Medicare angle.
 
 ---
 
@@ -175,7 +176,7 @@ Each comment is its own video. All three use the same look: a branded comment ca
 | 1:15 | "I'm worried about the recovery... I can't afford to not be able to use my knee... Not to say that doing the Jiffy Knee gets rid of all of that..." | TE2A4002 1:14 to 1:57 | Keep "Not to say that... gets rid of all of that." It's the honest line. |
 | End | End card | TE2A4003 2:44 to 2:52 | |
 
-**Title super:** "Why I changed how I do knee replacements." Don't use "thousands," since he says "many, many" and "years" on camera.
+**Title super:** "Thousands of traditional knee replacements. Here's why I changed." Patrick's rule is to lean on his thousands of traditional replacements. On camera he says "many, many" and "years," so the number lives in the super, not in his mouth.
 **Alt take:** TE2A4001 1:01 to 1:43 (switch answer). Use it only if TE2A4002 has an issue.
 **Don't use:** TE2A4001 0:00 to 0:52 and 1:43 to 2:02 (producer and chair adjustment); TE2A4002 1:57 to 2:39 (goes to brief 7).
 **Cut-down:** TE2A4003 fear (0:19 to 0:46) → TE2A4002 0:20 to 1:01 → end card, about 1:15.

@@ -1,4 +1,7 @@
 # Arch Orthopedic & Spine: Scripts for the 10 Sprint 1 Concepts
+
+> **Scope update (Patrick's rules, Dec 23):** Arch content is Jiffy Knee only, with Dr. Ashford the only person on camera. Spine, robotic or partial knee, other providers and patient-on-camera ideas below are out of scope unless Patrick reopens them. Ad hooks mention Athens, GA. Say "minimally traumatic," never "minimally invasive." No "proven," no studies, no Medicare angle.
+
 December 23, 2026. One script per concept, built from the concepts, hooks, headlines and objections files in this folder.
 
 **Rules for every script**

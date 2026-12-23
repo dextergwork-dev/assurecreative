@@ -1,4 +1,7 @@
 # Arch Orthopedic & Spine: Headlines for the 10 Sprint 1 Concepts
+
+> **Scope update (Patrick's rules, Dec 23):** Arch content is Jiffy Knee only, with Dr. Ashford the only person on camera. Spine, robotic or partial knee, other providers and patient-on-camera ideas below are out of scope unless Patrick reopens them. Ad hooks mention Athens, GA. Say "minimally traumatic," never "minimally invasive." No "proven," no studies, no Medicare angle.
+
 December 23, 2026. Five headlines per concept, matched to its awareness stage. Headlines are 4 to 8 words: the brief asks for 5 to 8, and a few short punchy ones are kept.
 
 **Meta warning.** Meta rejects ads that assert or imply a personal condition. Lines like "Your MRI was normal" are flagged "Meta risk." A patient or doctor saying "I..." is the safest version.

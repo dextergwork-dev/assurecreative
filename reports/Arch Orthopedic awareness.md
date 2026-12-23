@@ -1,4 +1,7 @@
 # Arch Orthopedic & Spine: Market Awareness
+
+> **Scope update (Patrick's rules, Dec 23):** Arch content is Jiffy Knee only, with Dr. Ashford the only person on camera. Spine, robotic or partial knee, other providers and patient-on-camera ideas below are out of scope unless Patrick reopens them. Ad hooks mention Athens, GA. Say "minimally traumatic," never "minimally invasive." No "proven," no studies, no Medicare angle.
+
 December 23, 2026. Uses the five avatars from `Arch Orthopedic evolve research.md`.
 
 **The short version:** Most of Arch's buyers are already product aware. They know knee replacement and spine surgeons exist, and many have tried shots and PT. Start there, with the mechanism and a doctor on camera. Local competitors' problem aware ads mostly just name the pain, so a specific problem aware ad can stand out.

@@ -1,4 +1,7 @@
 # Arch Orthopedic & Spine: 4-Layer Strategy Map (Jiffy Knee)
+
+> **Scope update (Patrick's rules, Dec 23):** Arch content is Jiffy Knee only, with Dr. Ashford the only person on camera. Spine, robotic or partial knee, other providers and patient-on-camera ideas below are out of scope unless Patrick reopens them. Ad hooks mention Athens, GA. Say "minimally traumatic," never "minimally invasive." No "proven," no studies, no Medicare angle.
+
 December 23, 2026. Built from the research, word bank, market read, differentiators and awareness files in this folder.
 
 **The short version:** 3 personas, each with 3 pain points, give 15 concepts. With 3 hooks each, that's 45 ads that Meta reads as genuinely different. Start with the "Dreading the recovery" persona and the "nobody explains the thigh cut" pain point. It's the most common fear, and no local competitor touches it.
