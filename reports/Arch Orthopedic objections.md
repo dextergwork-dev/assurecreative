@@ -68,3 +68,56 @@ December 23, 2026. Covers the two lead angles. Read with the evolve research and
 - **Dr. Callaway's sign-off** on the "know the source first" reassigning line
 - **Patient permission** for every Arch review quoted
 - **An Arch Jiffy Knee patient on camera,** for step 8 of the sequence
+
+---
+
+## Prevent first: what the structure handles before any explicit line
+
+### Jiffy Knee
+
+**Prevented by structure.** The opening stream of acceptances handles these before the viewer can form them:
+- **#1 horror stories:** named in the first three lines ("It's the recovery stories that keep you waiting"), then blamed on the thigh cut
+- **#5 no going back:** "everything short of surgery comes first" sits before the pitch
+- **#2 and #3 just a brand name, surgeon skill:** Dr. Ashford is on camera from the first second, so the authority is signalled before any claim
+
+**Needs explicit lines:** #4 shots, #6 recovery time, #7 insurance, #8 seeing the doctor, #9 too young
+
+**Hook that disarms before the pitch** (CarePod-style; each line should get a "yes"):
+> "If your knee is bone on bone, you've probably been told a replacement is where this ends up. And if you've asked around, you've heard the recovery stories. That's usually the part nobody explains: traditional knee replacement cuts through the main thigh tendon. I don't."
+
+**More line options** (to test against the main table's lines)
+
+| # | Type | Technique | Option |
+|---|---|---|---|
+| 1 | Product market | Reassigning | "The hard recovery you've heard about comes with the cut through the thigh tendon. The Jiffy Knee doesn't make that cut." |
+| 1 | Product market | Because | "You can use your thigh muscle right after surgery, because it was never cut." (Arch's page: "allowing you to engage your quadriceps immediately after surgery") |
+| 2 | Claim | Facts | "Billed as a standard knee replacement. Done by a surgeon who trained with the man who created it." |
+| 4 | Product market | Facts | "Shots treat the pain. A replacement treats the worn joint." |
+| 6 | Claim | Because | "We give you a recovery plan, not a promise, because every knee heals on its own timeline." |
+| 7 | Product market | Facts | "Covered under standard total knee replacement codes. No extra fees." (Arch's page) |
+| 9 | Avatar | Because | "Age alone doesn't decide it, because what matters is the state of your knee and how it's limiting your life." [need: Dr. Ashford to approve this wording] |
+
+### Spine
+
+**Prevented by structure.**
+- **#1 avoid surgery:** the angle itself ("not get talked into surgery") answers it in the hook
+- **#5 no warm feeling:** Dr. Callaway on camera with a spine model shows the visit before the pitch
+- **#4 not bad enough:** the opener speaks to people who've only tried stretches and a chiropractor
+
+**Needs explicit lines:** #2 failed surgery, #3 PT didn't work, #6 rushed
+
+**Hook that disarms before the pitch:**
+> "If your back's been hurting for months, you've probably tried the stretches. Maybe a chiropractor, maybe a shot. And you're scared the next step is surgery. Most people I see are scared of exactly that. So we start by finding where the pain is coming from."
+
+Before this runs, check the line "Most people I see are scared of exactly that" with Dr. Callaway. It has to be true for him to say it.
+
+**More line options**
+
+| # | Type | Technique | Option |
+|---|---|---|---|
+| 1 | Product market | Reversal | "Made for people who'd rather not have surgery." |
+| 2 | Product market | Reassigning | "Surgery is a bad fit when nobody's sure where the pain starts. That's the first thing we check." [needs Dr. Callaway's sign-off] |
+| 3 | Product market | Because | "PT works better once you know what it's treating, because the plan is built around where the pain comes from." |
+| 6 | Product market | Facts | "'He spent time explaining to me what was happening with my spine. He used a model of the spine and my xrays.'" (Arch review, Torie) |
+
+**Avoided on purpose:** reversals on claim objections, and facts on avatar objections, per the lesson. Spine #5 stays a "because" line.
