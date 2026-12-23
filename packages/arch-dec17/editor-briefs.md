@@ -16,47 +16,99 @@ Full audio (WAV, 56:30) is in the same folder, if you need cleaner sound.
 
 ---
 
-## 1. Comment replies: "Isn't this just the subvastus approach?"
+## 1. React to comments: 3 ads, one comment each
+
+Each comment is its own video. All three use the same look: a branded comment card on screen (typed text, generic avatar, no real usernames, no fake platform screenshot) while Dr. Ashford reads it, then his answer to camera, then the end card. Show the comment card text exactly as written below.
+
+### Ad 1: "Not new, just a subvastus approach"
 
 | Field | Value |
 |---|---|
-| Ad Concept (Test Type) | Comment-reply format. One full 3-comment video, plus each comment as its own short cut. |
+| Ad Concept (Test Type) | Comment reply, skeptic objection |
 | Desire (LF8) | Freedom from fear, pain and danger |
-| Avatar | People with bone-on-bone knees researching Jiffy Knee who suspect it's just marketing |
-| Angle | You'll hear a surgeon answer the skeptics straight, including what Jiffy Knee doesn't change |
-| Mechanism | Same subvastus idea, but with new instrumentation and exposure techniques, so the view is as good as a traditional approach and the quad isn't cut |
+| Avatar | People researching Jiffy Knee who think it's just the old subvastus approach with new marketing |
+| Angle | You'll hear a surgeon agree with the fair part, then explain what's actually new |
+| Mechanism | New instrumentation and exposure techniques give the subvastus approach as good a view as a traditional knee, so the quad doesn't have to be cut |
 | Awareness Level | Product aware |
-| Why we testing it? | Skeptic comments are the top objection we found online ("just a trademarked variant of a subvastus procedure"). An honest reply that agrees with the fair part builds trust. |
+| Why we testing it? | It's the top skeptic objection online. Agreeing first, then correcting, builds more trust than a defense. |
 
-**Clips**
-- [TE2A3986](https://drive.google.com/file/d/1jow2xBgE3RM1GtoPoIcYZxG2_5aCsVtE/view)
-- [TE2A3987](https://drive.google.com/file/d/14Kd4eYrbrLGgrUW5hRlVO2xcTUom3dGv/view)
-- [TE2A3999](https://drive.google.com/file/d/1Wrr8V6eZFdGrBsVWM51PvGQCbSQWsILl/view)
+**Clips:** [TE2A3987](https://drive.google.com/file/d/14Kd4eYrbrLGgrUW5hRlVO2xcTUom3dGv/view) · [TE2A3999](https://drive.google.com/file/d/1Wrr8V6eZFdGrBsVWM51PvGQCbSQWsILl/view) · [TE2A3986](https://drive.google.com/file/d/1jow2xBgE3RM1GtoPoIcYZxG2_5aCsVtE/view) · [TE2A4003](https://drive.google.com/file/d/1sqS2uxiJSf9h8LsESnvC-3PVH5nKQRGa/view)
 
-### Comment cards
-Show each comment as a clean branded comment card (typed text, generic avatar, no real usernames, no fake platform screenshot). Hold it long enough to read, about 3 seconds.
+**Comment card:** "Not new - just a subvastus approach - been done for years - exposure typically is not as good - patients the same at 3-6 months - no new break through here folks"
 
-### Cuts (best take per comment)
-| # | Comment on card | His answer | Notes |
+| Time | What happens | Source | On screen |
 |---|---|---|---|
-| C1 | "Not new, just a subvastus approach, been done for years. Exposure typically not as good. Patients the same at 3 to 6 months. No new breakthrough here, folks." | **Short:** TE2A3999 0:16 to 0:38 ("Well, they're right in the sense... So I would disagree.") **Long:** TE2A3987 0:17 to 0:59 | The long take adds his honest line about long-term outcomes being similar. Use it in the full video. |
-| C2 | "Who qualifies for a Jiffy Knee? I had a total knee replacement and it hurt like hell. I didn't get to 118 degrees until 5 to 6 months later." | TE2A3987 1:22 to 2:04 ("Yes, all knee replacements hurt... not in the same universe of pain...") | Best line of the batch: "not in the same universe of pain." Don't use the TE2A3999 version, which has a "weeks, I'm sorry, months" slip. |
-| C3 | "Is it true Jiffy Knee gives a faster initial recovery, but it's similar to traditional around the 3-month mark?" | TE2A3999 1:15 to 1:43 ("Yeah, I think that's true...") | TE2A3987's version cuts off mid-sentence, so use TE2A3999. |
+| 0:00 | He reads the comment: "So one user says: not new, just a subvastus approach..." | TE2A3987 from "So one user says" (about 0:06) to 0:17 | Comment card over his read, then cut to him |
+| 0:11 | "So they're correct, it is very similar to the traditional subvastus approach... we actually get just as good, if not better, exposure..." | TE2A3987 0:17 to 0:41 | Close-up. Super: "Same idea. Better view." |
+| 0:35 | "They also say patients are the same at three to six months. Yes, long-term outcomes, not a whole lot different... it's more the short-term, that zero to six-week, zero to eight-week mark..." | TE2A3987 0:41 to 0:59 | Results super |
+| 0:53 | End card | TE2A4003 2:44 to 2:52 | |
 
-### Versions
-| Version | Order | Length |
-|---|---|---|
-| V1 full | Hook card "Reading the comments about Jiffy Knee" → C1 long → C2 → C3 → end card | About 2:00 |
-| V2 | C1 short → end card | About 0:35 |
-| V3 | C2 → end card | About 0:55 |
-| V4 | C3 → end card | About 0:40 |
-
-**Alt takes:** TE2A3986 0:29 to 1:06 is a clean C1 answer. Use it if the TE2A3999 framing or audio is weaker.
-**Don't use:** TE2A3987 0:59 to 1:04 (producer: "Keep going?").
-
-**Hook super ideas: "A surgeon reads the comments" or "Isn't this just the subvastus approach?"**
+**Length:** about 60 seconds
+**Short version (about 35 seconds):** TE2A3999 0:06 to 0:38 (his read, then "they're right in the sense... So I would disagree") → end card
+**Alt answer:** TE2A3986 0:29 to 1:06, if the TE2A3987 framing or audio is weaker
+**Hook super ideas:** "Isn't Jiffy Knee just the subvastus approach?" or "A surgeon answers the skeptics"
 
 ---
+
+### Ad 2: "Who qualifies for a Jiffy Knee?"
+
+| Field | Value |
+|---|---|
+| Ad Concept (Test Type) | Comment reply, bad-experience story |
+| Desire (LF8) | Freedom from fear, pain and danger |
+| Avatar | People who had a painful traditional knee replacement, or know someone who did, and dread doing the other knee |
+| Angle | You'll hear why patients who've had both say the Jiffy Knee side wasn't "in the same universe of pain" |
+| Mechanism | Muscle-sparing access, so the early recovery hurts less, though it still hurts |
+| Awareness Level | Product aware |
+| Why we testing it? | The commenter's pain story mirrors our biggest avatar's fear, and his "same universe" line is the strongest of the shoot. |
+
+**Clips:** [TE2A3987](https://drive.google.com/file/d/14Kd4eYrbrLGgrUW5hRlVO2xcTUom3dGv/view) · [TE2A3994](https://drive.google.com/file/d/1aBL6haGBH6gP1Si1ks4MlYrlGSRfk5dQ/view) · [TE2A3999](https://drive.google.com/file/d/1Wrr8V6eZFdGrBsVWM51PvGQCbSQWsILl/view) · [TE2A4003](https://drive.google.com/file/d/1sqS2uxiJSf9h8LsESnvC-3PVH5nKQRGa/view)
+
+**Comment card:** "Who qualifies for a Jiffy Knee?!?! I had a TKR and it hurt like "hell" I didn't get to 118 till 5-6 months later! Ughh"
+
+| Time | What happens | Source | On screen |
+|---|---|---|---|
+| 0:00 | He reads the comment: "Another user asks, who qualifies for a Jiffy Knee? I had a total knee replacement and it hurt like hell..." | TE2A3987 from "Another user asks" (about 1:05) to 1:22 | Comment card over his read |
+| 0:17 | "Yes, all knee replacements hurt... The Jiffy Knee, I would say just the big difference is faster recovery and less pain. Doesn't necessarily mean no recovery and no pain..." | TE2A3987 1:22 to about 1:44 | Close-up. Super: "Not painless. Less pain." |
+| 0:39 | "...patients who have had one knee replaced with the traditional and then we go do the Jiffy Knee on the other side... not in the same universe of pain I experienced with the other side." | TE2A3987 about 1:44 to 2:04 | Super: "Not in the same universe of pain." Results super |
+| 0:59 | Optional fit tag, since his answer doesn't say who qualifies: "Straightforward, moderate to severe arthritis... putting it off because of the recovery? Definitely the Jiffy Knee..." | TE2A3994 0:28 to 0:50 | Super: "Who's a good fit?" |
+| End | End card | TE2A4003 2:44 to 2:52 | |
+
+**Length:** about 60 seconds, or about 80 with the fit tag
+**Don't use:** TE2A3987 0:59 to 1:05 ("Keep going? Yep. Was that the third one?"), or TE2A3999's read at 0:38 to 0:52, which has a "weeks, I'm sorry, months" slip
+**Alt answer:** TE2A3999 0:52 to 1:15 ("everybody's experience differs..."). It's shorter, but softer.
+**Hook super ideas:** "Had a painful knee replacement? Watch this before the other knee" or "Not in the same universe of pain"
+
+---
+
+### Ad 3: "Is it similar by the 3-month mark?"
+
+| Field | Value |
+|---|---|
+| Ad Concept (Test Type) | Comment reply, honest comparison |
+| Desire (LF8) | Freedom from fear, pain and danger |
+| Avatar | People who've read that results even out by 3 months and wonder if Jiffy Knee is worth seeking out |
+| Angle | You'll hear straight what changes and what doesn't |
+| Mechanism | Same implant, so long-term results are similar. The difference is the first eight weeks. |
+| Awareness Level | Solution aware into product aware |
+| Why we testing it? | A surgeon agreeing that long-term results are similar is disarming, and it makes the early-weeks difference more believable. |
+
+**Clips:** [TE2A3999](https://drive.google.com/file/d/1Wrr8V6eZFdGrBsVWM51PvGQCbSQWsILl/view) · [TE2A3987](https://drive.google.com/file/d/14Kd4eYrbrLGgrUW5hRlVO2xcTUom3dGv/view) · [TE2A4003](https://drive.google.com/file/d/1sqS2uxiJSf9h8LsESnvC-3PVH5nKQRGa/view)
+
+**Comment card:** "Is it true that the Jiffy provides faster initial recovery but it is similar in recovery around the 3 month mark when compared to traditional TKAs?"
+
+| Time | What happens | Source | On screen |
+|---|---|---|---|
+| 0:00 | He reads the comment, then: "Yeah, I think that's true. Long-term outcomes between Jiffy Knee and the traditional knee replacement, probably not a whole lot different. It's really that early post-operative period, and especially that first eight weeks of recovery, is significantly faster and less painful with the Jiffy Knee." | TE2A3999 1:15 to 1:43 | Comment card over his read, then close-up. Super: "The difference: the first 8 weeks." Results super |
+| 0:28 | End card | TE2A4003 2:44 to 2:52 | |
+
+**Length:** about 35 seconds
+**Longer version (about 50 seconds):** TE2A3987 2:04 to about 2:40, ending on "...they get the Jiffy Knee replacement on the other side." Cut before "That's the people who can...", where the take stops mid-sentence.
+**Hook super ideas:** "Does Jiffy Knee even matter after 3 months?" or "What changes, and what doesn't"
+
+---
+
+**For all three ads (from the batch rules):** a "Dr. William Ashford, MD" lower third on his first appearance, and the super "In Dr. Ashford's experience. Individual results vary." on recovery and pain lines. All three ads run as one video batch.
 
 ## 2. Google questions
 
