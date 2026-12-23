@@ -297,6 +297,7 @@ Show each comment as a clean branded comment card (typed text, generic avatar, n
 The rankings differ between sessions (anti-inflammatories: A in session A, B in session B; brace: B in A, "B to C" in B). Each version uses one session only.
 
 **Session B, rapid-fire (V1, recommended lead)**
+
 | Item | Answer | Tier |
 |---|---|---|
 | Physical therapy | TE2A3997 1:16 to 1:28 | S |
@@ -309,6 +310,7 @@ The rankings differ between sessions (anti-inflammatories: A in session A, B in 
 Intro line: TE2A3997 1:07 to 1:16 (interviewer: "let's rank the following treatments...") or a title card.
 
 **Session A, long version (V2)**
+
 | Item | Answer | Tier |
 |---|---|---|
 | Physical therapy | TE2A3992 0:30 to 0:52 | S |
