@@ -94,7 +94,7 @@ December 23, 2026. Covers the two lead angles. Read with the evolve research and
 | 2 | Claim | Facts | "Billed as a standard knee replacement. Done by a surgeon who trained with the man who created it." |
 | 4 | Product market | Facts | "Shots treat the pain. A replacement treats the worn joint." |
 | 6 | Claim | Because | "We give you a recovery plan, not a promise, because every knee heals on its own timeline." |
-| 7 | Product market | Facts | "Covered under standard total knee replacement codes. No extra fees." (Arch's page) |
+| 7 | Product market | Facts | "Covered under standard total knee replacement codes (no extra fees)" (Arch's page) |
 | 9 | Avatar | Because | "Age alone doesn't decide it, because what matters is the state of your knee and how it's limiting your life." [need: Dr. Ashford to approve this wording] |
 
 ### Spine
